@@ -25,7 +25,9 @@ export interface Post {
   content: Block[];
 }
 
-export const posts: Post[] = [
+import { marketingPosts } from "./blog-posts-marketing";
+
+const basePosts: Post[] = [
   {
     slug: "does-my-business-need-a-blog",
     title: "Do you actually need a blog? Content marketing ROI for small businesses in 2026.",
@@ -3860,6 +3862,8 @@ export const posts: Post[] = [
     ],
   },
 ];
+
+export const posts: Post[] = [...marketingPosts, ...basePosts];
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);

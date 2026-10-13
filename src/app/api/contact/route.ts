@@ -12,7 +12,30 @@ interface ContactBody {
   cameFrom?: string;
 }
 
+const MAX_LEN = { name: 100, email: 254, company: 200, service: 50, budget: 50, cameFrom: 500, message: 5000 } as const;
+
+/** Best-effort per-IP limit. In-memory, so it resets per serverless instance; it blunts casual spam, not a determined botnet. */
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_PER_WINDOW = 5;
+const hits = new Map<string, number[]>();
+
+function rateLimited(ip: string) {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) {
+    for (const [key, times] of hits) if (now - times[times.length - 1] >= WINDOW_MS) hits.delete(key);
+  }
+  return recent.length > MAX_PER_WINDOW;
+}
+
 export async function POST(request: Request) {
+  const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  if (rateLimited(ip)) {
+    return NextResponse.json({ error: "Too many requests" }, { status: 429 });
+  }
+
   let body: ContactBody;
   try {
     body = await request.json();
@@ -24,6 +47,13 @@ export async function POST(request: Request) {
 
   if (!name?.trim() || !email?.trim() || !message?.trim() || !service?.trim()) {
     return NextResponse.json({ error: "Missing required fields" }, { status: 422 });
+  }
+
+  for (const [key, max] of Object.entries(MAX_LEN)) {
+    const value = (body as Record<string, unknown>)[key];
+    if (value !== undefined && (typeof value !== "string" || value.length > max)) {
+      return NextResponse.json({ error: `Invalid ${key}` }, { status: 422 });
+    }
   }
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -42,7 +72,7 @@ export async function POST(request: Request) {
       from: "PinexaDigital Contact <contact@pinexadigital.com>",
       to: "sales@pinexadigital.com",
       replyTo: email,
-      subject: `New inquiry from ${name}`,
+      subject: `New inquiry from ${name.replace(/[\r\n]+/g, " ")}`,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,

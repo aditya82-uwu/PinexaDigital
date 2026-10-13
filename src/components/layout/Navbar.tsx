@@ -88,7 +88,7 @@ export default function Navbar() {
             href="/contact"
             className="h-10 px-5 flex items-center text-[14px] font-semibold bg-accent-solid text-white rounded-full hover:opacity-90 transition-opacity"
           >
-            Get a quote
+            Free audit
           </Link>
         </div>
 
@@ -124,7 +124,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
               className="h-11 w-full flex items-center justify-center text-[14px] font-semibold bg-accent-solid text-white rounded-full"
             >
-              Get a quote
+              Free audit
             </Link>
           </div>
         </div>

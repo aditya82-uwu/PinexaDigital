@@ -5,10 +5,11 @@ import { SITE, siteUrl, pageMetadata } from "@/lib/site-config";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { faqPageJsonLd } from "@/lib/faq-schema";
+import PlanBuilder from "@/components/ui/PlanBuilder";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Pricing – Transparent Web Design Packages",
-  description: `Simple, transparent pricing for web design, SEO, and e-commerce. No hidden fees. ${SITE.brandName} serves US clients with fixed-price packages and scoped SEO quotes.`,
+  title: "Digital Marketing Pricing and Packages",
+  description: `Transparent digital marketing pricing: websites from $299, SEO, PPC, social and content retainers quoted after a free audit, website care from $97 a month.`,
   path: "/pricing",
 });
 
@@ -17,13 +18,13 @@ const tiers = [
     name: "Starter",
     price: "$299",
     period: "one-time",
-    description: "For small businesses launching their first professional website.",
+    description: "A professional, SEO-ready website with analytics, the foundation every marketing channel needs.",
     features: [
       "Up to 5 pages",
       "Mobile-responsive design",
-      "Contact form",
-      "Basic SEO setup",
-      "Google Analytics",
+      "Contact form and lead tracking",
+      "Basic on-page SEO setup",
+      "Google Analytics 4 and Search Console",
       "1 round of revisions",
       "2-week delivery",
     ],
@@ -34,14 +35,15 @@ const tiers = [
     name: "Growth",
     price: "$499",
     period: "one-time",
-    description: "For businesses serious about generating leads and growing online.",
+    description: "A lead-generating website with advanced SEO and conversion tracking, ready for ads and content.",
     features: [
       "Up to 12 pages",
       "Custom design system",
-      "Advanced SEO (on-page + technical)",
-      "Blog setup",
-      "Lead capture forms",
-      "Speed optimisation",
+      "Advanced SEO (on-page and technical)",
+      "Blog setup for content marketing",
+      "Lead capture forms and landing page",
+      "Speed optimization",
+      "Google Tag Manager and ad pixels",
       "3 rounds of revisions",
       "3-week delivery",
     ],
@@ -49,47 +51,55 @@ const tiers = [
     featured: true,
   },
   {
-    name: "Enterprise",
+    name: "Marketing retainer",
     price: "Custom",
-    period: "project",
-    description: "For large projects, e-commerce, and ongoing partnerships.",
+    period: "per month",
+    description: "Ongoing digital marketing scoped to your goals after a free audit, with a fixed monthly quote.",
     features: [
-      "Unlimited pages",
-      "E-commerce integration",
-      "Custom functionality",
-      "Priority support",
-      "Monthly maintenance",
-      "Performance reporting",
-      "Dedicated project manager",
+      "SEO, content, and link building",
+      "Google Ads, Meta Ads, and LinkedIn Ads",
+      "Social media management",
+      "Email marketing and automation",
+      "E-commerce growth and CRO",
+      "Monthly performance report",
+      "Dedicated point of contact",
     ],
-    cta: "Let's talk",
+    cta: "Get a free audit",
     featured: false,
   },
 ];
 
 const faqs = [
   {
+    q: "How much do digital marketing services cost?",
+    a: "Website packages are fixed at $299 (Starter) and $499 (Growth). SEO, PPC, social media, content, and email marketing are monthly retainers. We scope them after a free audit and send a fixed quote, because the right budget depends on your market, competition, and goals. Simple automations start at $200.",
+  },
+  {
+    q: "Do you charge a percentage of ad spend?",
+    a: "No. PPC management is a fixed monthly fee. Your ad budget is paid directly to Google, Meta, or LinkedIn from your own accounts, so you can see every cent.",
+  },
+  {
     q: "Do you offer payment plans?",
-    a: "Yes, we split all projects 50% upfront and 50% on delivery. Enterprise projects can be split into 3 milestones.",
+    a: "Website projects are split 50% upfront and 50% on delivery. Larger projects can be split into milestones. Retainers are billed monthly.",
   },
   {
-    q: "What's included after launch?",
-    a: "All packages include 30 days of free bug fixes. After that, we offer monthly maintenance plans starting at $97/month.",
+    q: "Are there long-term contracts?",
+    a: "No. Monthly marketing plans and website care plans run month to month. We earn your business every month by showing results.",
   },
   {
-    q: "How long does a project take?",
-    a: "Starter projects typically take 2 weeks. Growth projects take 3 weeks. Enterprise timelines depend on scope.",
+    q: "What currency do you bill in, and do you work with international clients?",
+    a: "Prices are listed in US dollars. We work with businesses worldwide, including the United States, United Kingdom, Canada, Australia, the Middle East, India, and Europe, and we accept international payments.",
   },
   {
-    q: "Do you work with US businesses only?",
-    a: "We work with businesses worldwide but specialise in the US market, so our designs, copy guidance, and SEO strategies are tailored for US audiences.",
+    q: "What is included after launch?",
+    a: "Website packages include 30 days of free bug fixes. After that, website care plans start at $97 a month and cover updates, backups, monitoring, and analytics reviews.",
   },
 ];
 
 const pricingJsonLd = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "PinexaDigital Web Design Packages",
+  name: "PinexaDigital Digital Marketing Pricing",
   url: siteUrl("/pricing"),
   itemListElement: [
     {
@@ -98,7 +108,7 @@ const pricingJsonLd = {
       item: {
         "@type": "Offer",
         name: "Starter",
-        description: "For small businesses launching their first professional website. Up to 5 pages, 2-week delivery.",
+        description: "SEO-ready website with analytics. Up to 5 pages, 2-week delivery.",
         price: "299",
         priceCurrency: "USD",
         url: siteUrl("/pricing"),
@@ -116,7 +126,7 @@ const pricingJsonLd = {
       item: {
         "@type": "Offer",
         name: "Growth",
-        description: "For businesses serious about generating leads. Up to 12 pages, advanced SEO, 3-week delivery.",
+        description: "Lead-generating website with advanced SEO and conversion tracking. Up to 12 pages, 3-week delivery.",
         price: "499",
         priceCurrency: "USD",
         url: siteUrl("/pricing"),
@@ -133,8 +143,8 @@ const pricingJsonLd = {
       position: 3,
       item: {
         "@type": "Offer",
-        name: "Enterprise",
-        description: "For large projects, e-commerce, and ongoing partnerships. Custom pricing.",
+        name: "Marketing retainer",
+        description: "Monthly digital marketing (SEO, PPC, social, content, email) scoped after a free audit. Custom pricing.",
         url: siteUrl("/pricing"),
       },
     },
@@ -156,12 +166,14 @@ export default function PricingPage() {
         <div className="max-w-350 mx-auto">
           <Breadcrumb crumbs={[{ label: "Pricing" }]} />
           <div className="flex justify-center"><Eyebrow className="mb-3">Pricing</Eyebrow></div>
-          <h1 className="display-xl text-title mb-4">Simple, transparent pricing.</h1>
+          <h1 className="display-xl text-title mb-4">Digital marketing pricing, made simple.</h1>
           <p className="text-[18px] leading-7 text-prose max-w-lg mx-auto">
-            Fixed-price packages. No hourly billing. No surprises.
+            Fixed-price website packages and scoped monthly marketing plans. No hourly billing, no percentage-of-spend fees, no surprises.
           </p>
         </div>
       </section>
+
+      <PlanBuilder />
 
       <section className="bg-surface py-20 px-6">
         <div className="max-w-350 mx-auto grid md:grid-cols-3 gap-4">
@@ -225,8 +237,8 @@ export default function PricingPage() {
 
       <section className="bg-invert py-20 px-6 text-center">
         <div className="max-w-350 mx-auto">
-          <h2 className="display-lg text-on-invert mb-4">Not sure which plan is right?</h2>
-          <p className="text-[18px] text-[#888] mb-8 max-w-sm mx-auto">Tell us about your project and we&apos;ll recommend the best fit.</p>
+          <h2 className="display-lg text-on-invert mb-4">Not sure which plan is right for you?</h2>
+          <p className="text-[18px] text-[#888] mb-8 max-w-sm mx-auto">Tell us about your goals and we will recommend the best fit.</p>
           <Link href="/contact" className="h-12 px-8 inline-flex items-center rounded-full bg-white text-[#171717] text-[16px] font-medium hover:bg-[#f0f0f0] transition-colors">
             Talk to us
           </Link>

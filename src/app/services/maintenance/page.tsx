@@ -11,8 +11,8 @@ import ServicesSidebarNav from "@/components/ui/ServicesSidebarNav";
 import { SITE, siteUrl, pageMetadata } from "@/lib/site-config";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Website Maintenance & Support Plans",
-  description: `Keep your website fast, secure, and up to date with ${SITE.brandName}'s monthly maintenance plans. Starting at $97/month. Updates, backups, monitoring, and priority support.`,
+  title: "Website Maintenance and Support Plans",
+  description: `Website maintenance plans from $97 a month: updates, backups, uptime monitoring, security, analytics reviews and SEO health checks.`,
   path: "/services/maintenance",
 });
 
@@ -23,7 +23,7 @@ const serviceJsonLd = {
   description: "Monthly website maintenance plans: security, updates, backups, and support. Starting at $97/month.",
   url: siteUrl("/services/maintenance"),
   provider: { "@id": `${siteUrl()}/#organization` },
-  areaServed: { "@type": "Country", name: "United States" },
+  areaServed: SITE.markets.map((name) => ({ "@type": name === "Europe" ? "Continent" : "Country", name })),
   offers: {
     "@type": "Offer",
     price: "97",
@@ -140,17 +140,17 @@ export default function MaintenancePage() {
       {/* ── Hero ── */}
       <section className="bg-card pt-12 md:pt-20 pb-16 px-6 border-b border-line">
         <div className="max-w-350 mx-auto">
-          <Breadcrumb crumbs={[{ label: "Services", href: "/services" }, { label: "Maintenance" }]} />
-          <Eyebrow className="mb-3">Website Maintenance</Eyebrow>
-          <h1 className="display-xl text-title mb-4 max-w-2xl">Your website, always fast and always secure.</h1>
+          <Breadcrumb crumbs={[{ label: "Services", href: "/services" }, { label: "Website Care & Analytics" }]} />
+          <Eyebrow className="mb-3">Website Care &amp; Analytics</Eyebrow>
+          <h1 className="display-xl text-title mb-4 max-w-2xl">Website maintenance that protects your rankings and your leads.</h1>
           <p className="text-[18px] leading-7 text-prose max-w-xl mb-5">
-            Monthly plans so you never worry about security patches, plugin updates, performance drift, or broken features again.
+            Monthly website maintenance plans covering security, updates, backups, uptime, analytics and SEO health, so your marketing never runs on a broken site.
           </p>
           <div className="grid lg:grid-cols-2 gap-10 items-start mb-8">
             <DoodleArrow className="w-20 h-24 text-faint" />
             <div>
               <p className="text-[16px] leading-7 text-prose mb-6">
-                A website is not a one-time project. It&apos;s an ongoing business asset that needs care to stay valuable. Software updates, security patches, performance monitoring, and regular content freshness aren&apos;t optional for a site that represents your business to thousands of potential customers.
+                A website is not a one-time project. It&apos;s an ongoing business asset that needs care to stay valuable. Software updates, security patches, performance monitoring, and regular content freshness aren&apos;t optional for the site every SEO, ads, email and social campaign sends its traffic to. When the site slows down or tracking breaks, every marketing channel pays for it.
               </p>
               <div className="grid grid-cols-2 gap-x-6 gap-y-2.5">
                 {tags.map((tag) => (
@@ -279,7 +279,7 @@ export default function MaintenancePage() {
       {/* ── CTA ── */}
       <section className="bg-invert py-20 px-6 text-center">
         <div className="max-w-350 mx-auto">
-          <h2 className="display-lg text-on-invert mb-4">Questions about maintenance?</h2>
+          <h2 className="display-lg text-on-invert mb-4">Questions about website maintenance?</h2>
           <p className="text-[18px] text-[#888] mb-8">We&apos;re happy to recommend the right plan or create a custom option for your needs.</p>
           <Link href="/contact" className="h-12 px-8 inline-flex items-center rounded-full bg-white text-[#171717] text-[16px] font-medium hover:bg-[#f0f0f0] transition-colors">
             Contact us

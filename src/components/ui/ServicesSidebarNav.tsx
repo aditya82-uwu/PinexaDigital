@@ -1,20 +1,14 @@
 import Link from "next/link";
-import { Code2, Workflow, ShoppingBag, Search, ShieldCheck } from "lucide-react";
-
-const services = [
-  { title: "Web Design & Development", href: "/services/web-design", icon: Code2 },
-  { title: "CRM Automation & Integration", href: "/services/crm-automation", icon: Workflow },
-  { title: "E-commerce Solutions", href: "/services/ecommerce", icon: ShoppingBag },
-  { title: "SEO", href: "/services/seo", icon: Search },
-  { title: "Website Maintenance", href: "/services/maintenance", icon: ShieldCheck },
-];
+import { services } from "@/lib/services-data";
+import { serviceIcon } from "@/components/ui/ServiceIcon";
 
 export default function ServicesSidebarNav({ currentHref }: { currentHref: string }) {
   return (
     <div>
       <p className="eyebrow mb-4">Our Services</p>
       <ul className="flex flex-col gap-2.5">
-        {services.map(({ title, href, icon: Icon }) => {
+        {services.map(({ navTitle, href, icon }) => {
+          const Icon = serviceIcon(icon);
           const active = href === currentHref;
           return (
             <li key={href}>
@@ -27,7 +21,7 @@ export default function ServicesSidebarNav({ currentHref }: { currentHref: strin
                 }`}
               >
                 <Icon size={16} className="shrink-0" />
-                {title}
+                {navTitle}
               </Link>
             </li>
           );

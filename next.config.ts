@@ -7,17 +7,19 @@ import type { NextConfig } from "next";
  * middleware to thread a per-request nonce through every inline script/style.
  */
 // React/Next.js dev mode uses eval() for error overlays and stack traces (never in production builds).
+// googletagmanager.com / google-analytics.com are allowed for GA4 (see components/layout/Analytics.tsx).
+const gaScript = "https://www.googletagmanager.com";
 const scriptSrc = process.env.NODE_ENV === "development"
-  ? "script-src 'self' 'unsafe-inline' 'unsafe-eval'"
-  : "script-src 'self' 'unsafe-inline'";
+  ? `script-src 'self' 'unsafe-inline' 'unsafe-eval' ${gaScript}`
+  : `script-src 'self' 'unsafe-inline' ${gaScript}`;
 
 const csp = [
   "default-src 'self'",
   scriptSrc,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data:",
+  "img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com",
   "font-src 'self' data:",
-  "connect-src 'self'",
+  "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
   "frame-ancestors 'self'",
   "base-uri 'self'",
   "form-action 'self'",

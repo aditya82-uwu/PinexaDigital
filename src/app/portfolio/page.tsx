@@ -7,8 +7,8 @@ import Eyebrow from "@/components/ui/Eyebrow";
 import CircleArrowLink from "@/components/ui/CircleArrowLink";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Portfolio & Live Demos – See Our Work",
-  description: `Browse ${SITE.brandName}'s live website demos across industries, including gyms, restaurants, hotels, clinics, law firms, and more.`,
+  title: "Web Design Portfolio and Live Website Demos",
+  description: `Browse ${SITE.brandName}'s live website demos for gyms, restaurants, hotels, clinics, law firms and real estate. Fast, SEO-ready sites.`,
   path: "/portfolio",
 });
 
@@ -20,7 +20,7 @@ const demos = [
     desc: "High-energy fitness studio site with class schedules, memberships, and trainer profiles.",
     url: `https://gym.${SITE.baseDomain}`,
     tags: ["Fitness", "Booking"],
-    /* Simulated hero colours for the preview card */
+    /* Simulated hero colors for the preview card */
     heroBg: "from-[#0a0a0a] via-[#111] to-[#1a0500]",
     heroAccent: "bg-orange-500",
     navBg: "bg-[#0a0a0a]",
@@ -205,7 +205,7 @@ function PreviewCard({ demo }: { demo: (typeof demos)[0] }) {
 const portfolioJsonLd = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "PinexaDigital Industry Demos",
+  name: "PinexaDigital Industry Website Demos",
   itemListElement: demos.map((demo, i) => ({
     "@type": "ListItem",
     position: i + 1,
@@ -231,10 +231,10 @@ export default function PortfolioPage() {
       <section className="bg-card pt-12 md:pt-20 pb-16 px-6 text-center border-b border-line">
         <div className="max-w-350 mx-auto">
           <Breadcrumb crumbs={[{ label: "Portfolio" }]} />
-          <div className="flex justify-center"><Eyebrow className="mb-3">Live Demo Showcase</Eyebrow></div>
-          <h1 className="display-xl text-title mb-4">See exactly what we build.</h1>
+          <div className="flex justify-center"><Eyebrow className="mb-3">Website Portfolio</Eyebrow></div>
+          <h1 className="display-xl text-title mb-4">Websites built to rank and convert.</h1>
           <p className="text-[18px] leading-7 text-prose max-w-lg mx-auto">
-            Click any card to preview a live website we&apos;ve built for that industry, then imagine your brand in its place.
+            Every marketing channel sends traffic to a website. Preview live sites we have built for different industries, each one fast, SEO-ready, and designed to turn visitors into inquiries.
           </p>
         </div>
       </section>
@@ -247,7 +247,7 @@ export default function PortfolioPage() {
               <Eyebrow className="mb-1">Industry Demos</Eyebrow>
               <h2 className="display-lg text-title">{demos.length} live websites, ready to preview.</h2>
             </div>
-            <span className="hidden md:block text-[13px] text-faint">Hover a card → click Live Preview</span>
+            <span className="hidden md:block text-[13px] text-faint">Hover a card, then click Live Preview</span>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -261,10 +261,10 @@ export default function PortfolioPage() {
       {/* CTA */}
       <section className="bg-invert py-20 px-6 text-center">
         <div className="max-w-350 mx-auto">
-          <h2 className="display-lg text-on-invert mb-4">Want a site like these for your business?</h2>
-          <p className="text-[18px] text-[#888] mb-8 max-w-md mx-auto">Tell us your industry and goals, and we&apos;ll build something better than the demo.</p>
+          <h2 className="display-lg text-on-invert mb-4">Want a website that supports your marketing?</h2>
+          <p className="text-[18px] text-[#888] mb-8 max-w-md mx-auto">Tell us your industry and goals, and we will plan the website and the marketing that brings it traffic.</p>
           <Link href="/contact" className="h-12 px-8 inline-flex items-center gap-2 rounded-full bg-white text-[#171717] text-[16px] font-medium hover:bg-[#f0f0f0] transition-colors">
-            Start your project <ArrowRight size={16} />
+            Get a free audit <ArrowRight size={16} />
           </Link>
         </div>
       </section>

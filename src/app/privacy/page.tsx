@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const lastUpdated = "June 29, 2026";
+const lastUpdated = "October 13, 2026";
 
 const sections = [
   {
@@ -31,7 +31,7 @@ const sections = [
     title: "3. How we share your information",
     body: [
       "We do not sell, rent, or trade your personal information to third parties.",
-      "We may share information with service providers who help us operate our business: for example, an email service to deliver your message to our team, or an analytics provider to process anonymised site usage data. These providers are contractually required to handle your information only as directed by us and in accordance with applicable privacy laws.",
+      "We may share information with service providers who help us operate our business: for example, an email service to deliver your message to our team, or an analytics provider to process anonymized site usage data. Because we serve clients worldwide, your information may be processed in countries other than your own, with appropriate safeguards in place. These providers are contractually required to handle your information only as directed by us and in accordance with applicable privacy laws.",
       "We will disclose information if required to do so by law or in response to valid legal process.",
     ],
   },
@@ -46,21 +46,23 @@ const sections = [
     title: "5. Data retention",
     body: [
       "Contact form submissions are retained in our email system for as long as reasonably necessary to manage client relationships and project records, typically 3 years from last contact.",
-      "Analytics data is retained in accordance with Google Analytics' default retention settings (26 months) and is anonymised.",
+      "Analytics data is retained in accordance with Google Analytics' default retention settings (26 months) and is anonymized.",
     ],
   },
   {
     title: "6. Your rights",
     body: [
       "You have the right to request access to the personal information we hold about you, request correction of inaccurate information, or request deletion of your information. To exercise any of these rights, contact us at " + SITE.emailContact + ".",
+      "Visitors in the European Economic Area, the United Kingdom, and similar jurisdictions: under the GDPR and UK GDPR you also have the right to restrict or object to processing, the right to data portability, and the right to lodge a complaint with your local data protection authority. Our legal bases for processing are your consent (for example, when you submit a form) and our legitimate interest in operating and improving our website and services.",
       "California residents: Under CCPA, you have the right to know what personal information we collect and how it is used, the right to request deletion, and the right to opt out of the sale of personal information. We do not sell personal information.",
+      "Residents of other regions with data protection laws, such as Canada, Australia, and India, may exercise the rights those laws provide by contacting us at the address above.",
       "We will respond to verified requests within 30 days.",
     ],
   },
   {
-    title: "7. CAN-SPAM compliance",
+    title: "7. Email compliance",
     body: [
-      "Any commercial email communications we send will clearly identify the sender, include a physical address, and provide a clear opt-out mechanism. We honour all opt-out requests promptly.",
+      "Any commercial email communications we send will clearly identify the sender, provide a clear opt-out mechanism, and comply with applicable laws such as CAN-SPAM in the United States, GDPR and PECR in Europe and the United Kingdom, and CASL in Canada. We honor all opt-out requests promptly.",
     ],
   },
   {

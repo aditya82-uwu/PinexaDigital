@@ -8,9 +8,13 @@ export const SITE = {
   emailContact: "contact@pinexadigital.com",
   emailSales: "sales@pinexadigital.com",
   phone: "+91 78198 32001",
-  tagline: "We build websites that get found and convert.",
+  tagline: "Digital marketing that turns searches into customers.",
   description:
-    "Web design and SEO agency for US businesses: high-converting websites, technical and local SEO, e-commerce, and CRM automation.",
+    "Digital marketing agency for businesses worldwide: SEO, Google Ads, social media, content, email, web design and e-commerce growth.",
+  /** Short label used in titles, alt text and structured data. */
+  positioning: "Digital Marketing Agency",
+  /** Markets we actively serve; used in structured data and copy. Not exclusive. */
+  markets: ["United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates", "India", "Europe"],
 } as const;
 
 export function siteUrl(path: string = "") {
@@ -38,13 +42,13 @@ export function pageMetadata({
       title,
       description,
       siteName: SITE.brandName,
-      images: [{ url: "/logo.png", width: 512, height: 512, alt: `${SITE.brandName} Web Design & SEO Agency` }],
+      images: [{ url: "/og", width: 1200, height: 630, alt: `${SITE.brandName} ${SITE.positioning}` }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/logo.png"],
+      images: ["/og"],
     },
   };
 }

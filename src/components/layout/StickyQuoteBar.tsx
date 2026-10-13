@@ -6,7 +6,7 @@ import Link from "next/link";
 import { X, ArrowRight } from "lucide-react";
 
 const STORAGE_KEY = "pinexa-quote-bar-dismissed";
-/** Show once the visitor has scrolled past this fraction of the page — deep enough
+/** Show once the visitor has scrolled past this fraction of the page, deep enough
  *  that they've seen the content, not an immediate "you just got here" interruption. */
 const SCROLL_THRESHOLD = 0.55;
 
@@ -55,7 +55,7 @@ export default function StickyQuoteBar() {
     >
       {/*
         pr-20/28 keeps this bar's content clear of FloatingContact's fixed bottom-right
-        icons (same corner-collision issue fixed on the mobile blog post — solved here
+        icons (same corner-collision issue fixed on the mobile blog post, solved here
         the same way, by never letting the two overlap in the first place).
       */}
       <div className="bg-card border-t border-line shadow-card-lg">
@@ -63,21 +63,21 @@ export default function StickyQuoteBar() {
           {/*
             Inline `whiteSpace: nowrap` (not just the `truncate` utility) because the
             site's global `p { text-wrap: pretty }` base rule lives outside any
-            `@layer`, so it beats Tailwind's layered `truncate` utility in the cascade —
+            `@layer`, so it beats Tailwind's layered `truncate` utility in the cascade -
             an inline style is the one thing guaranteed to win regardless.
           */}
           <p
             className="text-[13px] sm:text-[14px] text-prose flex-1 min-w-0 truncate"
             style={{ whiteSpace: "nowrap" }}
           >
-            <span className="hidden sm:inline">Ready to talk about your project? </span>
-            Get a free, no-obligation quote.
+            <span className="hidden sm:inline">Ready to grow your business online? </span>
+            Get a free marketing audit.
           </p>
           <Link
             href="/contact"
             className="shrink-0 h-9 sm:h-10 px-4 sm:px-5 inline-flex items-center gap-1.5 text-[13px] font-semibold bg-accent-solid text-white rounded-full hover:opacity-90 transition-opacity"
           >
-            Get a quote
+            Free audit
             <ArrowRight size={13} />
           </Link>
           <button

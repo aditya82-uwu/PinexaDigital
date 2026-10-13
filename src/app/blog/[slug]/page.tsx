@@ -14,6 +14,13 @@ export async function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
 
+/** Keeps meta descriptions under ~160 characters so they are not cut off mid-sentence in search results. */
+function clampDescription(text: string, max = 158): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.]$/, "") + ".";
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -23,7 +30,7 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return {};
   const metaTitle = post.seoTitle ?? post.title;
-  const metaDescription = post.seoDescription ?? post.excerpt;
+  const metaDescription = clampDescription(post.seoDescription ?? post.excerpt);
   return {
     title: metaTitle,
     description: metaDescription,
@@ -303,13 +310,13 @@ export default async function BlogPostPage({
             <div className="bg-invert rounded-xl p-8 shadow-card-lg">
               <h3 className="display-sm text-on-invert mb-3">Ready to apply this?</h3>
               <p className="text-[14px] leading-6 text-[#888] mb-6">
-                Tell us about your project and we&apos;ll follow up within 24 hours.
+                Tell us about your business and we&apos;ll follow up within 24 hours with a free audit.
               </p>
               <Link
                 href="/contact"
                 className="h-12 w-full flex items-center justify-center rounded-full bg-white text-[#171717] text-[15px] font-medium hover:bg-[#f0f0f0] transition-colors"
               >
-                Get a free quote
+                Get a free marketing audit
               </Link>
             </div>
           </div>
@@ -325,7 +332,7 @@ export default async function BlogPostPage({
           <div>
             <p className="text-[15px] font-semibold text-title mb-1">{SITE.brandName}</p>
             <p className="text-[14px] leading-6 text-prose">
-              Web design and SEO agency helping US businesses grow online. We write about web design, SEO, e-commerce, and digital growth for business owners who want honest, actionable information.
+              Digital marketing agency helping businesses worldwide grow online. We write about SEO, PPC, social media, content marketing, email, web design, and e-commerce for business owners who want honest, actionable information.
             </p>
           </div>
         </div>
@@ -361,7 +368,7 @@ export default async function BlogPostPage({
             className="h-11 px-6 inline-flex items-center rounded-full text-white text-[14px] font-medium hover:opacity-90 transition-opacity"
             style={{ background: "linear-gradient(135deg, #0F4C3A 0%, #22C55E 100%)" }}
           >
-            Get a free quote
+            Get a free marketing audit
           </Link>
         </div>
       </section>

@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import {
-  Code2, Workflow, ShoppingBag, Search, ShieldCheck, ArrowRight, ArrowUpRight,
-  Clock, BarChart3, Zap, Globe, MessageSquare, Layers, ChevronDown, Check,
+  ShieldCheck, ArrowRight, ArrowUpRight,
+  Clock, BarChart3, Zap, Globe, MessageSquare, Layers, Check,
 } from "lucide-react";
+import { serviceIcon } from "@/components/ui/ServiceIcon";
+import { services as serviceData } from "@/lib/services-data";
 import Eyebrow from "@/components/ui/Eyebrow";
 import CircleArrowLink from "@/components/ui/CircleArrowLink";
 import StatCard from "@/components/ui/StatCard";
@@ -16,6 +17,10 @@ import DottedWaveBackground from "@/components/ui/DottedWaveBackground";
 import Tabs from "@/components/ui/Tabs";
 import PostCard from "@/components/ui/PostCard";
 import { getAllPosts } from "@/lib/blog-data";
+import AuditRequestForm from "@/components/ui/AuditRequestForm";
+import GrowthCalculator from "@/components/ui/GrowthCalculator";
+import FAQAccordion from "@/components/ui/FAQAccordion";
+import { homeFaqs } from "@/lib/home-faq";
 import { SITE } from "@/lib/site-config";
 
 /* ─── Animation helper ─── */
@@ -34,93 +39,84 @@ const reveal = {
 };
 
 /* ─── Data (all real, kept in sync with services/pricing/portfolio pages) ─── */
-const services = [
-  {
-    icon: Code2,
-    title: "Web Design & Development",
-    desc: "Custom, high-converting websites built for speed, SEO, and your US audience.",
-    href: "/services/web-design",
-    pastel: "bg-amber-100 dark:bg-amber-950/25",
-  },
-  {
-    icon: Workflow,
-    title: "CRM Automation & Integration",
-    desc: "Automate your sales workflows with n8n, Zapier, and Make so no lead falls through.",
-    href: "/services/crm-automation",
-    pastel: "bg-sky-100 dark:bg-sky-950/25",
-  },
-  {
-    icon: ShoppingBag,
-    title: "E-commerce Solutions",
-    desc: "Shopify, WooCommerce, and custom stores optimised for US shoppers.",
-    href: "/services/ecommerce",
-    pastel: "bg-emerald-100 dark:bg-emerald-950/25",
-  },
-  {
-    icon: Search,
-    title: "SEO",
-    desc: "Technical SEO, on-page optimisation, content, and local search to grow organic traffic.",
-    href: "/services/seo",
-    pastel: "bg-rose-100 dark:bg-rose-950/25",
-  },
+const pastels = [
+  "bg-amber-100 dark:bg-amber-950/25",
+  "bg-sky-100 dark:bg-sky-950/25",
+  "bg-emerald-100 dark:bg-emerald-950/25",
+  "bg-rose-100 dark:bg-rose-950/25",
+  "bg-violet-100 dark:bg-violet-950/25",
+  "bg-orange-100 dark:bg-orange-950/25",
 ];
 
+const homeServiceSlugs = ["seo", "paid-advertising", "social-media-marketing", "content-marketing", "crm-automation", "web-design"];
+
+const services = homeServiceSlugs.map((slug, i) => {
+  const svc = serviceData.find((x) => x.slug === slug)!;
+  return {
+    icon: serviceIcon(svc.icon),
+    title: svc.navTitle,
+    desc: svc.shortDesc,
+    href: svc.href,
+    pastel: pastels[i % pastels.length],
+  };
+});
+
 const stats = [
-  { num: 2,  suffix: " Week",  label: "Average Delivery", Icon: Clock },
-  { num: 24, suffix: " Hr",    label: "Response Time",    Icon: MessageSquare },
-  { num: 0,  suffix: "",       label: "Hidden Fees",       Icon: ShieldCheck },
+  { num: 7,  suffix: "",       label: "Marketing services under one roof", Icon: Layers },
+  { num: 24, suffix: " Hr",    label: "Response Time",                     Icon: MessageSquare },
+  { num: 0,  suffix: "",       label: "Hidden Fees",                       Icon: ShieldCheck },
 ];
 
 const whyUs = [
-  { icon: Zap,           title: "Lightning Fast Delivery", desc: "From kickoff to live site in 3 weeks, without cutting corners." },
-  { icon: Globe,         title: "US Market Expertise",     desc: "We know what American customers expect and design specifically for that." },
-  { icon: BarChart3,     title: "Results-Focused",         desc: "Every decision traces back to traffic, leads, and revenue, not just looks." },
-  { icon: MessageSquare, title: "Clear Communication",     desc: "No agency jargon. You're always in the loop with clear, honest updates." },
+  { icon: BarChart3,     title: "Results-Focused",     desc: "Every decision traces back to traffic, leads, and revenue, not vanity metrics." },
+  { icon: Layers,        title: "One Integrated Team", desc: "SEO, ads, content, social, and email planned together so channels support each other." },
+  { icon: Globe,         title: "Global Market Reach", desc: "Campaigns built around the language, search habits, and buying behavior of your market." },
+  { icon: MessageSquare, title: "Clear Communication", desc: "No agency jargon. You always know what was done, what it cost, and what it produced." },
 ];
 
 const steps = [
   {
     n: "01",
-    title: "Discovery call",
-    desc: "We learn your goals, audience, and vision and recommend the right approach before we touch a pixel.",
+    title: "Audit and strategy",
+    desc: "We audit your website, search visibility, ads, and competitors, then agree goals and a channel plan before spending a cent of your budget.",
     icon: MessageSquare,
     pastel: "bg-sky-100 dark:bg-sky-950/25",
     photo: "/images/home/process-discovery.webp",
     stats: [
-      { num: "30 Min", label: "Discovery call" },
+      { num: "Free", label: "Marketing audit" },
       { num: "24 Hr",  label: "Response time" },
     ],
   },
   {
     n: "02",
-    title: "Design sprint",
-    desc: "Full mockups delivered within 5 business days. Iterate until every detail is right.",
+    title: "Plan and build",
+    desc: "We build campaigns, content, tracking, and landing pages, and you approve the plan before anything goes live.",
     icon: Layers,
     pastel: "bg-rose-100 dark:bg-rose-950/25",
     photo: "/images/home/process-design.webp",
     stats: [
-      { num: "5 Days", label: "Mockup delivery" },
-      { num: "3",      label: "Rounds of revision" },
+      { num: "7 Days", label: "To first deliverables" },
+      { num: "100%", label: "Approval before launch" },
     ],
   },
   {
     n: "03",
-    title: "Build & launch",
-    desc: "We develop, test, optimise, and go live, then submit your sitemap to Google on day one.",
+    title: "Launch, measure, scale",
+    desc: "We launch, report every month in plain language, and put more budget behind what produces leads and revenue.",
     icon: Zap,
     pastel: "bg-emerald-100 dark:bg-emerald-950/25",
     photo: "/images/home/process-launch.webp",
     stats: [
-      { num: "2 Week", label: "Average delivery" },
-      { num: "90+",    label: "PageSpeed score" },
+      { num: "Monthly", label: "Performance report" },
+      { num: "24 Hr",   label: "Response time" },
     ],
   },
 ];
 
 const pricingTiers = [
-  { name: "Starter",    price: "$299",  period: "one-time", desc: "For small businesses launching their first professional website.", featured: false },
-  { name: "Growth",     price: "$499",  period: "one-time", desc: "For businesses serious about generating leads and growing online.", featured: true },
-  { name: "Enterprise", price: "Custom", period: "project",  desc: "For large projects, e-commerce, and ongoing partnerships.",         featured: false },
+  { name: "Starter",            price: "$299",   period: "one-time",  desc: "A professional, SEO-ready website with analytics, ideal as the foundation for your marketing.", featured: false },
+  { name: "Growth",             price: "$499",   period: "one-time",  desc: "A lead-generating website with advanced SEO, blog setup, and conversion tracking.",           featured: true },
+  { name: "Marketing retainer", price: "Custom", period: "per month", desc: "SEO, paid ads, social, content, and email, scoped after a free audit.",                       featured: false },
 ];
 
 const workSamples = [
@@ -130,14 +126,13 @@ const workSamples = [
 ];
 
 const trustPoints = [
-  "Fixed pricing, so you know your total cost before we start",
-  "2–3 week delivery for most projects",
-  "30-day post-launch support at no extra charge",
+  "Free marketing audit and a fixed quote before we start",
+  "Month-to-month plans with no long contracts",
+  "Plain-language monthly reporting on leads and revenue",
 ];
 
 /* ─── Page ─── */
 export default function HomeClient() {
-  const router = useRouter();
   const posts = getAllPosts().slice(0, 3);
 
   return (
@@ -146,7 +141,7 @@ export default function HomeClient() {
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <Image
           src="/images/home/hero-desk.webp"
-          alt="PinexaDigital team collaborating"
+          alt="PinexaDigital digital marketing team collaborating"
           fill
           priority
           sizes="100vw"
@@ -161,39 +156,25 @@ export default function HomeClient() {
         <div className="relative max-w-350 mx-auto px-6 py-32 w-full">
           <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: 0.1 } } }} className="max-w-2xl">
             <motion.div variants={stagger(0)}>
-              <Eyebrow tone="on-contrast" className="mb-6">Now taking US clients</Eyebrow>
+              <Eyebrow tone="on-contrast" className="mb-6">Digital marketing agency, working worldwide</Eyebrow>
             </motion.div>
 
             <motion.h1 variants={stagger(0.05)} className="display-hero text-white mb-6">
-              We build websites that get found and convert.
+              Digital marketing you can trace to revenue.
             </motion.h1>
 
             <motion.p variants={stagger(0.1)} className="text-[19px] leading-8 text-white/70 mb-10 max-w-lg">
-              Web design and SEO for businesses ready to grow online. Fast delivery, transparent pricing, real results.
+              SEO, Google Ads, social, content, and email, run as one system. Fixed fees instead of percentage-of-spend, month-to-month terms, and ad accounts that stay in your name.
             </motion.p>
 
-            <motion.div variants={stagger(0.15)} className="relative max-w-md mb-6">
-              <select
-                aria-label="How can we help?"
-                defaultValue=""
-                onChange={(e) => { if (e.target.value) router.push(e.target.value); }}
-                className="w-full h-14 pl-6 pr-12 rounded-full bg-accent-solid text-white text-[15px] font-semibold appearance-none cursor-pointer hover:opacity-90 transition-opacity focus-visible:outline-2 focus-visible:outline-white"
-              >
-                <option value="" disabled>How can we help?</option>
-                {services.map((s) => (
-                  <option key={s.href} value={s.href} className="text-title bg-card">{s.title}</option>
-                ))}
-              </select>
-              <ChevronDown size={20} className="absolute right-5 top-1/2 -translate-y-1/2 text-white pointer-events-none" />
+            <motion.div variants={stagger(0.15)} className="mb-5">
+              <AuditRequestForm />
             </motion.div>
 
-            <motion.div variants={stagger(0.2)} className="flex flex-wrap gap-3">
-              <Link href="/contact" className="h-13 px-7 flex items-center gap-2 rounded-full bg-white text-[#171717] text-[15px] font-semibold hover:opacity-90 transition-opacity">
-                Start your project <ArrowRight size={16} />
-              </Link>
-              <Link href="/portfolio" className="h-13 px-7 flex items-center rounded-full border border-white/30 text-white text-[15px] font-medium hover:bg-white/10 transition-colors">
-                See our work
-              </Link>
+            <motion.div variants={stagger(0.2)} className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[14px]">
+              <Link href="/services" className="text-white/80 hover:text-white underline underline-offset-4">Browse services</Link>
+              <Link href="/pricing" className="text-white/80 hover:text-white underline underline-offset-4">See what it costs</Link>
+              <Link href="/portfolio" className="text-white/80 hover:text-white underline underline-offset-4">See our websites</Link>
             </motion.div>
           </motion.div>
         </div>
@@ -226,7 +207,7 @@ export default function HomeClient() {
               </div>
               <div className="absolute top-4 right-4 flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-3 py-1.5">
                 <Globe size={12} className="text-white" />
-                <span className="text-white text-[11px] font-semibold">US-focused</span>
+                <span className="text-white text-[11px] font-semibold">Clients worldwide</span>
               </div>
             </div>
 
@@ -251,9 +232,9 @@ export default function HomeClient() {
 
           <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={reveal}>
             <Eyebrow className="mb-5">Why PinexaDigital</Eyebrow>
-            <h2 className="display-lg text-title mb-4">We&apos;re not just another web agency.</h2>
+            <h2 className="display-lg text-title mb-4">A digital marketing agency built around results.</h2>
             <p className="text-prose text-[16px] leading-7 mb-8">
-              We&apos;re a focused team obsessed with one thing: measurable results for US businesses. No bloat, no fluff. Just clean, fast, conversion-optimized digital products.
+              We are a digital marketing company and SEO agency helping businesses in the United States, United Kingdom, Canada, Australia, the Middle East, India, and beyond get found online and turn attention into inquiries. SEO, paid ads, content, social, email, and web design, planned together and measured against revenue.
             </p>
             <div className="grid sm:grid-cols-2 gap-5 mb-8">
               {whyUs.map(({ icon: Icon, title, desc }, i) => (
@@ -289,9 +270,9 @@ export default function HomeClient() {
       <section className="bg-surface py-24 px-6 overflow-hidden">
         <div className="max-w-350 mx-auto">
           <div className="text-center mb-14">
-            <div className="flex justify-center"><Eyebrow className="mb-4">What we build</Eyebrow></div>
-            <h2 className="display-lg text-title mb-3">Everything your business needs online.</h2>
-            <p className="text-prose max-w-xl mx-auto">From first impression to final conversion, we handle every digital touchpoint.</p>
+            <div className="flex justify-center"><Eyebrow className="mb-4">What we do</Eyebrow></div>
+            <h2 className="display-lg text-title mb-3">Digital marketing services for every stage of growth.</h2>
+            <p className="text-prose max-w-xl mx-auto">From the first search to the final sale, we handle every channel that brings customers to you.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-6">
@@ -355,9 +336,9 @@ export default function HomeClient() {
 
           <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={reveal}>
             <Eyebrow tone="on-contrast" className="mb-5">How we work</Eyebrow>
-            <h2 className="display-lg text-on-contrast mb-4">Capabilities built around your goals.</h2>
+            <h2 className="display-lg text-on-contrast mb-4">Marketing built around your goals.</h2>
             <p className="text-on-contrast-faint text-[16px] leading-7 mb-8">
-              Every engagement is scoped around measurable outcomes: traffic, leads, and revenue, backed by transparent process at every step.
+              Every engagement is scoped around measurable outcomes (traffic, leads, and revenue) and backed by a transparent process at every step.
             </p>
             <Tabs
               tone="on-contrast"
@@ -386,13 +367,15 @@ export default function HomeClient() {
         </div>
       </section>
 
+      <GrowthCalculator />
+
       {/* ──── Work samples teaser ──── */}
       <section className="bg-surface py-24 px-6">
         <div className="max-w-350 mx-auto">
           <div className="flex items-end justify-between mb-12 flex-wrap gap-4">
             <div>
-              <Eyebrow className="mb-3">Our work</Eyebrow>
-              <h2 className="display-lg text-title">See exactly what we build.</h2>
+              <Eyebrow className="mb-3">Our websites</Eyebrow>
+              <h2 className="display-lg text-title">Websites built to convert visitors.</h2>
             </div>
             <CircleArrowLink href="/portfolio" label="View all work" />
           </div>
@@ -428,7 +411,7 @@ export default function HomeClient() {
       <section className="bg-card">
         <div className="text-center pt-24 pb-10 px-6">
           <div className="flex justify-center"><Eyebrow className="mb-4">How it works</Eyebrow></div>
-          <h2 className="display-lg text-title">From idea to live site in weeks.</h2>
+          <h2 className="display-lg text-title">From audit to results in weeks.</h2>
         </div>
 
         {steps.map(({ n, title, desc, pastel, photo, stats }, i) => {
@@ -475,7 +458,7 @@ export default function HomeClient() {
           <div className="text-center mb-14">
             <div className="flex justify-center"><Eyebrow className="mb-4">Pricing</Eyebrow></div>
             <h2 className="display-lg text-title mb-3">Simple, transparent pricing.</h2>
-            <p className="text-prose max-w-xl mx-auto">Fixed-price packages. No hourly billing. No surprises.</p>
+            <p className="text-prose max-w-xl mx-auto">Fixed-price website packages and scoped monthly marketing plans. No hourly billing. No surprises.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-4">
@@ -518,7 +501,7 @@ export default function HomeClient() {
           >
             <Image
               src="/images/home/contact-cta.webp"
-              alt="Let's talk about your project"
+              alt="Talk to a digital marketing expert"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -528,9 +511,9 @@ export default function HomeClient() {
 
           <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={reveal} className="px-6 py-20 lg:pr-6 lg:pl-0">
             <Eyebrow tone="on-contrast" className="mb-5">Get in touch</Eyebrow>
-            <h2 className="display-lg text-on-contrast mb-4">Let&apos;s build something great.</h2>
+            <h2 className="display-lg text-on-contrast mb-4">Let&apos;s grow your business online.</h2>
             <p className="text-on-contrast-faint text-[16px] leading-7 mb-8 max-w-md">
-              Tell us about your project. We respond to every inquiry within 24 hours with honest feedback on whether and how we can help.
+              Tell us about your business and goals. We respond to every inquiry within 24 hours with honest feedback on whether and how we can help.
             </p>
             <ul className="flex flex-col gap-3 mb-10">
               {trustPoints.map((item) => (
@@ -545,13 +528,24 @@ export default function HomeClient() {
         </div>
       </section>
 
+      {/* ──── FAQ ──── */}
+      <section className="bg-surface py-24 px-6">
+        <div className="max-w-195 mx-auto">
+          <div className="mb-10">
+            <Eyebrow className="mb-3">FAQ</Eyebrow>
+            <h2 className="display-lg text-title">Digital marketing questions, answered.</h2>
+          </div>
+          <FAQAccordion items={homeFaqs} />
+        </div>
+      </section>
+
       {/* ──── Blog teaser ──── */}
       <section className="bg-card py-24 px-6">
         <div className="max-w-350 mx-auto">
           <div className="flex items-end justify-between mb-12 flex-wrap gap-4">
             <div>
               <Eyebrow className="mb-3">Blog and articles</Eyebrow>
-              <h2 className="display-lg text-title">Insights for growing businesses.</h2>
+              <h2 className="display-lg text-title">Digital marketing insights for growing businesses.</h2>
             </div>
             <CircleArrowLink href="/blog" label="View all posts" />
           </div>

@@ -3,7 +3,7 @@ export default function MarqueeText({
   direction = "left",
   speed = 28,
   size = "lg",
-  separator = "—",
+  separator = "·",
   tone = "default",
 }: {
   items: string[];

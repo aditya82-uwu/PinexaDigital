@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer";
 import FloatingContact from "@/components/layout/FloatingContact";
 import StickyQuoteBar from "@/components/layout/StickyQuoteBar";
 import ThemeProvider from "./ThemeProvider";
+import Analytics from "@/components/layout/Analytics";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -25,20 +26,27 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: `${SITE.brandName} | Web Design & SEO Agency`,
+    default: `${SITE.brandName} | Digital Marketing Agency: SEO, PPC, Social Media`,
     template: `%s | ${SITE.brandName}`,
   },
   description: SITE.description,
   keywords: [
-    "web design agency",
-    "SEO agency",
+    "digital marketing agency",
+    "digital marketing services",
     "SEO services",
+    "SEO agency",
     "search engine optimization",
-    "web development",
-    "US web design",
-    "website design for small business",
-    "ecommerce development",
-    "CRM automation",
+    "PPC management",
+    "Google Ads management",
+    "social media marketing",
+    "content marketing",
+    "email marketing",
+    "marketing automation",
+    "lead generation",
+    "local SEO",
+    "web design and development",
+    "ecommerce marketing",
+    "small business marketing",
     "PinexaDigital",
   ],
   authors: [{ name: SITE.brandName, url: siteUrl() }],
@@ -47,17 +55,18 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
+    alternateLocale: ["en_GB", "en_CA", "en_AU", "en_IN"],
     url: siteUrl(),
     siteName: SITE.brandName,
-    title: `${SITE.brandName} | Web Design & SEO Agency`,
+    title: `${SITE.brandName} | Digital Marketing Agency: SEO, PPC, Social Media`,
     description: SITE.description,
-    images: [{ url: "/logo.png", width: 512, height: 512, alt: `${SITE.brandName} Web Design & SEO Agency` }],
+    images: [{ url: "/og", width: 1200, height: 630, alt: `${SITE.brandName} ${SITE.positioning}` }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.brandName} | Web Design & SEO Agency`,
+    title: `${SITE.brandName} | Digital Marketing Agency: SEO, PPC, Social Media`,
     description: SITE.description,
-    images: ["/logo.png"],
+    images: ["/og"],
   },
   icons: {
     icon: "/favicon.png",
@@ -94,8 +103,18 @@ const jsonLd = {
       url: siteUrl(),
       description: SITE.description,
       email: SITE.emailContact,
-      areaServed: { "@type": "Country", name: "United States" },
-      serviceType: ["Web Design", "Web Development", "SEO", "CRM Automation", "E-commerce", "Website Maintenance"],
+      areaServed: SITE.markets.map((name) => ({ "@type": name === "Europe" ? "Continent" : "Country", name })),
+      serviceType: [
+        "Digital Marketing",
+        "Search Engine Optimization",
+        "PPC and Paid Advertising",
+        "Social Media Marketing",
+        "Content Marketing",
+        "Email Marketing and Marketing Automation",
+        "Web Design and Development",
+        "E-commerce Marketing",
+        "Website Maintenance",
+      ],
       logo: {
         "@type": "ImageObject",
         url: `${siteUrl()}/logo.png`,
@@ -110,7 +129,7 @@ const jsonLd = {
         "@type": "ContactPoint",
         telephone: SITE.phone,
         contactType: "sales",
-        areaServed: "US",
+        areaServed: ["US", "GB", "CA", "AU", "AE", "IN", "EU"],
         availableLanguage: ["English"],
         email: SITE.emailContact,
       },
@@ -136,6 +155,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
           <FloatingContact />
           <StickyQuoteBar />
+          <Analytics />
         </ThemeProvider>
       </body>
     </html>

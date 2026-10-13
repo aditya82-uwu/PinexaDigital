@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Mail, MessageCircle, Clock, Check } from "lucide-react";
 import { SITE, pageMetadata } from "@/lib/site-config";
 import ContactForm from "./ContactForm";
@@ -7,21 +8,21 @@ import Eyebrow from "@/components/ui/Eyebrow";
 import DottedWaveBackground from "@/components/ui/DottedWaveBackground";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Us – Get a Free Quote",
-  description: `Get in touch with ${SITE.brandName}. Tell us about your project and we'll respond within 24 hours with a free, no-obligation quote.`,
+  title: "Contact a Digital Marketing Agency: Get a Free Audit",
+  description: `Talk to ${SITE.brandName} about SEO, PPC, social media, content, email and web design. Free marketing audit and a quote within 24 hours. Clients worldwide.`,
   path: "/contact",
 });
 
 const info = [
   { icon: Mail,          label: "Email",         value: SITE.emailSales,  href: `mailto:${SITE.emailSales}` },
   { icon: MessageCircle, label: "WhatsApp",      value: SITE.phone,        href: `https://wa.me/${SITE.phone.replace(/[^\d]/g, "")}` },
-  { icon: Clock,         label: "Response time", value: "Within 24 hours, Mon–Sat", href: null },
+  { icon: Clock,         label: "Response time", value: "Within 24 hours, Monday to Saturday", href: null },
 ];
 
 const trust = [
-  "Fixed pricing, so you know your total cost before we start",
-  "2–3 week delivery for most projects",
-  "30-day post-launch support at no extra charge",
+  "Free marketing audit and a fixed quote before we start",
+  "Month-to-month plans with no long contracts",
+  "Clients worldwide, with replies within 24 hours",
 ];
 
 export default function ContactPage() {
@@ -33,9 +34,9 @@ export default function ContactPage() {
         <div className="pt-4">
           <Breadcrumb crumbs={[{ label: "Contact" }]} />
           <Eyebrow tone="on-contrast" className="mb-3">Contact</Eyebrow>
-          <h1 className="display-xl text-on-contrast mb-5">Let&apos;s build something great.</h1>
+          <h1 className="display-xl text-on-contrast mb-5">Let&apos;s grow your business online.</h1>
           <p className="text-[18px] leading-7 text-on-contrast-faint mb-8">
-            Tell us about your project. We respond to every inquiry within 24 hours.
+            Tell us about your business and goals. We respond to every inquiry within 24 hours with a free audit and a clear plan.
           </p>
 
           <ul className="flex flex-col gap-3 mb-10">
@@ -73,9 +74,11 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Right — shown first on mobile so the form doesn't require scrolling past the trust/contact info */}
+        {/* Right, shown first on mobile so the form doesn't require scrolling past the trust/contact info */}
         <div className="order-first md:order-0">
-          <ContactForm />
+          <Suspense fallback={null}>
+            <ContactForm />
+          </Suspense>
         </div>
       </div>
     </section>

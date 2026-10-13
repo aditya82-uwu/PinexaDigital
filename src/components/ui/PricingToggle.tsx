@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 /**
- * Monthly/annually pill switch. Not wired into any page yet — PinexaDigital's
+ * Monthly/annually pill switch. Not wired into any page yet, PinexaDigital's
  * current plans (one-time project fees on /pricing, flat monthly plans on
  * /services/maintenance) have no annual variant to toggle to. Available for
  * reuse if real recurring/annual pricing is added later.

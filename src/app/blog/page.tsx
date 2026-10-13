@@ -8,8 +8,8 @@ import Eyebrow from "@/components/ui/Eyebrow";
 import { getAllPosts } from "@/lib/blog-data";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Blog – Web Design & Business Growth Tips",
-  description: `${SITE.brandName}'s blog offers actionable tips on web design, SEO, e-commerce, and growing your business online in the US market.`,
+  title: "Digital Marketing Blog: SEO, PPC and Social Media Tips",
+  description: `Practical digital marketing guides on SEO, Google Ads, PPC, social media, content marketing, email and e-commerce from ${SITE.brandName}.`,
   path: "/blog",
 });
 
@@ -18,7 +18,7 @@ const blogJsonLd = {
   "@type": "Blog",
   name: "PinexaDigital Blog",
   url: siteUrl("/blog"),
-  description: `${SITE.brandName}'s blog offers actionable tips on web design, SEO, e-commerce, and growing your business online in the US market.`,
+  description: `Practical digital marketing guides from ${SITE.brandName}: SEO, Google Ads and PPC, social media marketing, content marketing, email, web design and e-commerce growth for businesses worldwide.`,
   publisher: { "@id": `${siteUrl()}/#organization` },
 };
 
@@ -35,9 +35,9 @@ export default function BlogPage() {
         <div className="max-w-350 mx-auto">
           <Breadcrumb crumbs={[{ label: "Blog" }]} />
           <div className="flex justify-center"><Eyebrow className="mb-3">Blog</Eyebrow></div>
-          <h1 className="display-xl text-title mb-4">Insights for growing businesses.</h1>
+          <h1 className="display-xl text-title mb-4">Digital marketing insights for growing businesses.</h1>
           <p className="text-[18px] leading-7 text-prose max-w-lg mx-auto">
-            Actionable tips on web design, SEO, and digital growth, written for US business owners.
+            Practical guides on SEO, PPC, social media, content marketing, email, web design, and e-commerce growth, written for business owners anywhere in the world.
           </p>
         </div>
       </section>

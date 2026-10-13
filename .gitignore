@@ -51,3 +51,12 @@ skills-lock.json
 
 .vercel
 .env*
+
+# local audit artifacts
+/pinexadigital.com-audit/
+/pinexa-local-dev-audit/
+/.audit-home.json
+/*.err
+/home.json
+/portfolio.json
+/pricing.json

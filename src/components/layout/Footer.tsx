@@ -6,11 +6,14 @@ const cols = [
   {
     label: "SERVICES",
     links: [
-      { label: "Web Design",  href: "/services/web-design" },
-      { label: "CRM Automation", href: "/services/crm-automation" },
-      { label: "E-commerce",  href: "/services/ecommerce" },
-      { label: "SEO",         href: "/services/seo" },
-      { label: "Maintenance", href: "/services/maintenance" },
+      { label: "SEO Services",             href: "/services/seo" },
+      { label: "PPC & Google Ads",          href: "/services/paid-advertising" },
+      { label: "Social Media Marketing",   href: "/services/social-media-marketing" },
+      { label: "Content Marketing",        href: "/services/content-marketing" },
+      { label: "Email & Automation",       href: "/services/crm-automation" },
+      { label: "Web Design",               href: "/services/web-design" },
+      { label: "E-commerce Marketing",     href: "/services/ecommerce" },
+      { label: "Website Maintenance",      href: "/services/maintenance" },
     ],
   },
   {
@@ -66,10 +69,14 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-16 pt-8 border-t border-border-contrast flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p className="mt-12 max-w-2xl text-[13px] leading-6 text-on-contrast-faint">
+          {SITE.brandName} is a digital marketing company and SEO agency offering PPC management, social media management, content marketing, email automation, web development, and e-commerce growth for businesses worldwide.
+        </p>
+
+        <div className="mt-8 pt-8 border-t border-border-contrast flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <span className="font-display font-bold text-[15px] text-on-contrast">{SITE.brandName}</span>
           <p className="text-[12px] text-on-contrast-faint">
-            © {new Date().getFullYear()} {SITE.brandName}. All rights reserved.
+            © {new Date().getFullYear()} {SITE.brandName}. Digital marketing agency serving clients worldwide.
           </p>
         </div>
       </div>

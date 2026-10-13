@@ -9,22 +9,22 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const lastUpdated = "June 29, 2026";
+const lastUpdated = "October 13, 2026";
 
 const sections = [
   {
     title: "1. Services",
     body: [
-      "PinexaDigital provides web design, web development, SEO, e-commerce development, and website maintenance services to clients. The specific scope of services, deliverables, timeline, and pricing for each project are agreed upon in a written proposal or statement of work (SOW) before work begins.",
+      "PinexaDigital provides digital marketing services to clients worldwide, including search engine optimization (SEO), pay-per-click and paid social advertising, social media marketing, content marketing, email marketing and marketing automation, web design and development, e-commerce marketing, and website maintenance. The specific scope of services, deliverables, timeline, and pricing for each project are agreed upon in a written proposal or statement of work (SOW) before work begins.",
       "We reserve the right to decline any project at our discretion. Acceptance of payment does not constitute a guarantee to complete work if circumstances arise that make the project infeasible or incompatible with our working standards.",
     ],
   },
   {
     title: "2. Payment terms",
     body: [
-      "Fixed-price projects (web design, e-commerce development) require a 50% deposit before work begins, with the remaining 50% due upon project completion before final delivery. For larger Enterprise projects, milestone-based payment schedules may be agreed upon in the SOW.",
-      "Monthly retainer services (SEO, maintenance) are billed at the start of each billing cycle. Services will be suspended if payment is not received within 14 days of the billing date.",
-      "All prices are in US dollars. Invoices are due upon receipt unless otherwise specified in the proposal.",
+      "Fixed-price projects (web design, e-commerce builds, automation setups) require a 50% deposit before work begins, with the remaining 50% due upon project completion before final delivery. For larger Enterprise projects, milestone-based payment schedules may be agreed upon in the SOW.",
+      "Monthly retainer services (SEO, paid advertising management, social media, content marketing, email marketing, and maintenance) are billed at the start of each billing cycle. Advertising spend on Google, Meta, LinkedIn, and other platforms is paid by the client directly to the platform and is not included in our management fees. Services will be suspended if payment is not received within 14 days of the billing date.",
+      "All prices are in US dollars, and international clients are responsible for any bank, currency conversion, or local tax charges that apply. Invoices are due upon receipt unless otherwise specified in the proposal.",
     ],
   },
   {
@@ -68,7 +68,7 @@ const sections = [
     title: "8. Warranties",
     body: [
       "We warrant that we will perform services with reasonable skill and care, and that deliverables will conform to the specifications agreed in the project proposal.",
-      "We do not warrant that your website will achieve specific search engine rankings, conversion rates, or revenue outcomes. SEO and conversion performance depend on many factors outside our control.",
+      "We do not warrant that our services will achieve specific search engine rankings, advertising results, follower growth, conversion rates, or revenue outcomes. Marketing performance depends on many factors outside our control, including competition, platform algorithms, and market conditions.",
     ],
   },
   {

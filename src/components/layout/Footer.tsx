@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site-config";
+import { industries } from "@/lib/industries-data";
 import DottedWaveBackground from "@/components/ui/DottedWaveBackground";
 
 const cols = [
@@ -15,6 +16,10 @@ const cols = [
       { label: "E-commerce Marketing",     href: "/services/ecommerce" },
       { label: "Website Maintenance",      href: "/services/maintenance" },
     ],
+  },
+  {
+    label: "INDUSTRIES",
+    links: industries.slice(0, 6).map((i) => ({ label: i.name, href: `/industries/${i.slug}` })),
   },
   {
     label: "COMPANY",
@@ -47,7 +52,7 @@ export default function Footer() {
     <footer className="relative bg-contrast overflow-hidden">
       <DottedWaveBackground />
       <div className="relative max-w-[1400px] mx-auto px-6 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-10">
           {cols.map((col) => (
             <div key={col.label}>
               <p className="eyebrow mb-4 text-on-contrast-faint">{col.label}</p>

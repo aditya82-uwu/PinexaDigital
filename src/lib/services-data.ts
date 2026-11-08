@@ -477,12 +477,12 @@ export const services: Service[] = [
       "Integrations across your marketing and sales stack",
       "Workflow monitoring and error alerts",
     ],
-    metaTitle: "Email Marketing and Marketing Automation Services",
+    metaTitle: "CRM Automation Services and CRM Setup",
     metaDescription:
-      "Email marketing, CRM setup and marketing automation with n8n, Zapier and Make. Follow up every lead instantly. Simple builds from $200.",
+      "CRM automation services and CRM setup with n8n, Zapier and Make, plus email marketing automation. Follow up every lead instantly. Simple builds from $200.",
     serviceType: "Email Marketing and Marketing Automation",
     eyebrow: "Email & Marketing Automation",
-    h1: "Email and automation that replies before your competitor does.",
+    h1: "CRM automation and email that replies before your competitor does.",
     intro:
       "Most leads go to whoever answers first. We build the instant reply, the follow-up sequence and the CRM routing so that is you, even at 2 a.m.",
     overview:
@@ -533,6 +533,10 @@ export const services: Service[] = [
       "Testing on real data, documentation of every workflow and a handover so you are never locked in.",
     ],
     faqs: [
+      {
+        q: "What are CRM setup services?",
+        a: "CRM setup services configure your CRM to match how you sell: pipeline stages, fields, lead sources, user permissions and the first automations. We set up HubSpot, Zoho, Pipedrive, Salesforce and GoHighLevel, connect your forms and ad leads, and train your team.",
+      },
       {
         q: "How much does marketing automation cost?",
         a: "Simple single-workflow automations start at $200 to $300. Multi-system integrations, CRM migrations and large email programs are scoped after a discovery call and quoted at a fixed price.",
@@ -679,9 +683,9 @@ export const services: Service[] = [
       "Checkout and conversion rate optimization",
       "Multi-currency and multi-country setup",
     ],
-    metaTitle: "E-commerce Marketing Agency: Shopify and WooCommerce",
+    metaTitle: "Shopify and WooCommerce Marketing Agency",
     metaDescription:
-      "E-commerce marketing agency for Shopify and WooCommerce stores: product SEO, Google Shopping, Meta ads, email flows and CRO to grow online sales.",
+      "Shopify marketing agency and WooCommerce marketing agency: product SEO, Google Shopping, Meta ads, email flows and CRO to grow online store sales.",
     serviceType: "E-commerce Marketing and Development",
     eyebrow: "E-commerce Marketing",
     h1: "E-commerce marketing that grows orders, not just traffic.",

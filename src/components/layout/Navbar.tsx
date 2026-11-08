@@ -9,6 +9,7 @@ import { SITE } from "@/lib/site-config";
 
 const links = [
   { label: "Services",  href: "/services" },
+  { label: "Industries", href: "/industries" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Pricing",   href: "/pricing" },
   { label: "About",     href: "/about" },

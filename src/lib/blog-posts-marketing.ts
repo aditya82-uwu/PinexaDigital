@@ -181,9 +181,9 @@ export const marketingPosts: Post[] = [
     title: "How much do digital marketing services cost in 2026?",
     excerpt:
       "What digital marketing really costs: typical pricing models for SEO, PPC, social media, content, and email, what drives price, and how to avoid overpaying.",
-    seoTitle: "Digital Marketing Costs and Pricing (2026)",
+    seoTitle: "Digital Marketing Cost 2026: Price List and Packages",
     seoDescription:
-      "How much does digital marketing cost? Typical pricing for SEO, PPC, social media, content and email marketing, what affects price and how to budget wisely.",
+      "How much does digital marketing cost per month? Typical price list for SEO, PPC, social, content and email, monthly packages, agency fees and how to budget.",
     date: "2026-10-11",
     readTime: "8 min read",
     category: "Pricing",
@@ -239,6 +239,41 @@ export const marketingPosts: Post[] = [
       },
       {
         t: "h2",
+        v: "Digital marketing price list: typical monthly costs",
+      },
+      {
+        t: "ul",
+        v: [
+          "SEO: roughly $500 to $3,000 a month for most small and mid-size businesses.",
+          "PPC and Google Ads management: roughly $500 to $2,000 a month in fees, plus ad spend. See [PPC management pricing](/blog/ppc-management-pricing).",
+          "Social media marketing: roughly $500 to $2,500 a month.",
+          "Content marketing: roughly $500 to $3,000 a month. See [content marketing pricing](/blog/content-marketing-pricing-guide).",
+          "Email marketing and automation: roughly $300 to $1,500 a month.",
+          "Website design: from a few hundred dollars to $10,000 or more, depending on size and custom work.",
+        ],
+      },
+      {
+        t: "note",
+        v: "These are typical market ranges, not our quotes. Prices depend on your country, industry, and competition.",
+      },
+      {
+        t: "h2",
+        v: "Cost breakdown of end-to-end digital marketing services",
+      },
+      {
+        t: "p",
+        v: "A full-service program usually combines a strategy and audit phase, a website or landing page foundation, one or two traffic channels such as SEO and paid ads, content, email or automation, and monthly reporting. Many businesses start with one traffic channel and a fixed-price website, then add services as results come in. For what bundled plans include, see our guide to [digital marketing packages and monthly pricing](/blog/digital-marketing-packages-and-monthly-pricing).",
+      },
+      {
+        t: "h2",
+        v: "How much does a digital marketing agency cost?",
+      },
+      {
+        t: "p",
+        v: "Most agencies charge between $1,000 and $5,000 a month for a multi-channel retainer, though small local campaigns can cost less and enterprise programs far more. Agency fees are separate from ad spend. Always ask for a written scope and what is included before you compare prices.",
+      },
+      {
+        t: "h2",
         v: "Red flags in digital marketing quotes",
       },
       {
@@ -266,7 +301,7 @@ export const marketingPosts: Post[] = [
     title: "Social media marketing for business: a practical guide for 2026.",
     excerpt:
       "How to do social media marketing that produces results: choosing platforms, planning content, growing an audience, and measuring what matters.",
-    seoTitle: "Social Media Marketing Guide for Business (2026)",
+    seoTitle: "Social Media Marketing Guide: Plan, Post, Measure",
     seoDescription:
       "A practical social media marketing guide: choose the right platforms, plan content, grow your audience, run paid social and measure leads, not just likes.",
     date: "2026-10-10",

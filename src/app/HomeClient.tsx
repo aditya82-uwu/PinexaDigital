@@ -21,6 +21,7 @@ import AuditRequestForm from "@/components/ui/AuditRequestForm";
 import GrowthCalculator from "@/components/ui/GrowthCalculator";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import { homeFaqs } from "@/lib/home-faq";
+import { industries } from "@/lib/industries-data";
 import { SITE } from "@/lib/site-config";
 
 /* ─── Animation helper ─── */
@@ -364,6 +365,26 @@ export default function HomeClient() {
           {stats.map(({ num, suffix, label, Icon }, i) => (
             <StatCard key={label} Icon={Icon} to={num} suffix={suffix} label={label} tone="default" delay={i * 0.1} />
           ))}
+        </div>
+      </section>
+
+      {/* Who we help */}
+      <section className="bg-surface py-20 px-6">
+        <div className="max-w-350 mx-auto">
+          <div className="flex items-end justify-between mb-10 flex-wrap gap-4">
+            <div>
+              <Eyebrow className="mb-3">Who we help</Eyebrow>
+              <h2 className="display-lg text-title">Built for local trades and service businesses.</h2>
+            </div>
+            <CircleArrowLink href="/industries" label="All industries" />
+          </div>
+          <div className="flex flex-wrap gap-3">
+            {industries.map((i) => (
+              <Link key={i.slug} href={`/industries/${i.slug}`} className="px-5 h-12 inline-flex items-center rounded-full bg-card border border-line text-[14px] font-medium text-title hover:border-accent-solid hover:text-accent-solid transition-colors">
+                {i.name}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

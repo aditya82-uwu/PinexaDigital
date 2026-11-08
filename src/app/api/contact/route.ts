@@ -8,11 +8,12 @@ interface ContactBody {
   company?: string;
   service?: string;
   budget?: string;
+  industry?: string;
   /** Page the visitor was on immediately before landing on /contact (document.referrer). */
   cameFrom?: string;
 }
 
-const MAX_LEN = { name: 100, email: 254, company: 200, service: 50, budget: 50, cameFrom: 500, message: 5000 } as const;
+const MAX_LEN = { name: 100, email: 254, company: 200, service: 50, budget: 50, industry: 60, cameFrom: 500, message: 5000 } as const;
 
 /** Best-effort per-IP limit. In-memory, so it resets per serverless instance; it blunts casual spam, not a determined botnet. */
 const WINDOW_MS = 10 * 60 * 1000;
@@ -43,7 +44,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
   }
 
-  const { name, email, message, service, company, budget, cameFrom } = body;
+  const { name, email, message, service, company, budget, industry, cameFrom } = body;
 
   if (!name?.trim() || !email?.trim() || !message?.trim() || !service?.trim()) {
     return NextResponse.json({ error: "Missing required fields" }, { status: 422 });
@@ -79,6 +80,7 @@ export async function POST(request: Request) {
         company ? `Company: ${company}` : null,
         `Service: ${service}`,
         budget ? `Budget: ${budget}` : null,
+        industry ? `Industry: ${industry}` : null,
         cameFrom ? `Came from: ${cameFrom}` : null,
         ``,
         `Message:`,

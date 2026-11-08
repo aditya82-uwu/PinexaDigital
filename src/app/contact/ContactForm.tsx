@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { industries } from "@/lib/industries-data";
 import { Send, CheckCircle, ArrowRight, ArrowLeft } from "lucide-react";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -40,6 +41,7 @@ export default function ContactForm() {
   const [service, setService] = useState(presetService);
   const [budget, setBudget] = useState("");
   const [market, setMarket] = useState("");
+  const [industry, setIndustry] = useState(params.get("industry") ?? "");
   const [message, setMessage] = useState(presetNote);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -62,7 +64,7 @@ export default function ContactForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name, email, company, service, budget,
+          name, email, company, service, budget, industry,
           message: market ? `${message}\n\nTarget market: ${market}` : message,
           cameFrom: document.referrer || "Direct visit (no referrer)",
         }),
@@ -147,6 +149,14 @@ export default function ContactForm() {
                 </button>
               ))}
             </div>
+          </div>
+          <div className="flex flex-col gap-1.5">
+            <label htmlFor="industry" className="text-[13px] font-medium text-title">Type of business</label>
+            <select id="industry" value={industry} onChange={(e) => setIndustry(e.target.value)} className={`${inputCls} cursor-pointer`}>
+              <option value="">Select one...</option>
+              {industries.map((i) => (<option key={i.slug} value={i.slug}>{i.name}</option>))}
+              <option value="other">Something else</option>
+            </select>
           </div>
           <div className="flex flex-col gap-1.5">
             <label htmlFor="market" className="text-[13px] font-medium text-title">Which countries do you sell in?</label>

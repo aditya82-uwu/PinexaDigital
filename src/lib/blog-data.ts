@@ -26,6 +26,7 @@ export interface Post {
 }
 
 import { marketingPosts } from "./blog-posts-marketing";
+import { searchPosts } from "./blog-posts-search";
 
 const basePosts: Post[] = [
   {
@@ -3645,9 +3646,9 @@ const basePosts: Post[] = [
     title: "Web design for law firms: what actually builds trust and converts visitors into consultations.",
     excerpt:
       "Law firm website visitors are deciding who to trust during a stressful, high-stakes moment. What actually earns that trust in the first few seconds, and what advertising rules you can't ignore.",
-    seoTitle: "Law Firm Website Design Guide (2026)",
+    seoTitle: "Law Firm Web Design & Website Development (2026)",
     seoDescription:
-      "What law firm websites need to build trust and convert consultations in 2026: attorney bios, practice area pages, intake friction, and bar advertising rules.",
+      "Law firm web design and website development guide for attorneys, lawyers and solicitors: practice area pages, trust signals, intake forms and advertising rules.",
     date: "2026-09-21",
     readTime: "7 min read",
     category: "Industry",
@@ -3657,6 +3658,14 @@ const basePosts: Post[] = [
       {
         t: "p",
         v: "Someone landing on a law firm's website is usually in a stressful, high-stakes moment, an accident, a divorce, a charge, and deciding who to trust with it in under a minute. That means a law firm site has a narrower job than most: establish credibility fast, and make the next step, a call or a consultation request, as frictionless as possible. A site that looks dated or generic actively works against a firm that may otherwise be excellent, because trust is being judged before a single word of copy is read.",
+      },
+      {
+        t: "h2",
+        v: "Law firm website development: attorneys, lawyers and solicitors",
+      },
+      {
+        t: "p",
+        v: "Whether you call yourselves attorneys, lawyers, or solicitors, the buyer behaves the same way: they search for a specific problem, compare a few firms, and choose the one that looks credible and is easy to contact. Law firm website development therefore starts with practice area pages and trust signals, not with a flashy homepage. If you are budgeting, read our [law firm website cost guide](/blog/law-firm-website-cost), and for the wider picture see [digital marketing for law firms](/blog/digital-marketing-for-law-firms). Our [web design](/services/web-design) and [SEO](/services/seo) services cover both.",
       },
       {
         t: "h2",
@@ -3863,7 +3872,7 @@ const basePosts: Post[] = [
   },
 ];
 
-export const posts: Post[] = [...marketingPosts, ...basePosts];
+export const posts: Post[] = [...searchPosts, ...marketingPosts, ...basePosts];
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);

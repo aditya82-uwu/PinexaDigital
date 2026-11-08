@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site-config";
 import { getAllPosts } from "@/lib/blog-data";
+import { industries } from "@/lib/industries-data";
 
 /**
  * `lastModified` is set per-route below rather than derived automatically, since this
@@ -22,6 +23,7 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "/services/crm-automation", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-08-19" },
   { path: "/services/ecommerce",      priority: 0.8, changeFrequency: "monthly", lastModified: "2026-08-19" },
   { path: "/services/maintenance",    priority: 0.8, changeFrequency: "monthly", lastModified: "2026-08-19" },
+  { path: "/industries",             priority: 0.8, changeFrequency: "monthly", lastModified: "2026-11-09" },
   { path: "/pricing",                 priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
   { path: "/portfolio",               priority: 0.8, changeFrequency: "monthly", lastModified: "2026-08-19" },
   { path: "/about",                   priority: 0.7, changeFrequency: "monthly", lastModified: "2026-08-19" },
@@ -46,5 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...postEntries];
+  const industryEntries = industries.map((i) => ({
+    url: siteUrl(`/industries/${i.slug}`),
+    lastModified: "2026-11-09",
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...staticEntries, ...industryEntries, ...postEntries];
 }

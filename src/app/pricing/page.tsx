@@ -8,7 +8,7 @@ import { faqPageJsonLd } from "@/lib/faq-schema";
 import PlanBuilder from "@/components/ui/PlanBuilder";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Digital Marketing Pricing and Packages",
+  title: "Digital Marketing Pricing 2026: Packages and Costs",
   description: `Transparent digital marketing pricing: websites from $299, SEO, PPC, social and content retainers quoted after a free audit, website care from $97 a month.`,
   path: "/pricing",
 });
@@ -67,6 +67,15 @@ const tiers = [
     cta: "Get a free audit",
     featured: false,
   },
+];
+
+const marketRanges = [
+  { service: "SEO", range: "$500 to $3,000+ / month", note: "Technical, content and links. Higher for competitive markets." },
+  { service: "PPC and Google Ads management", range: "$500 to $2,000 / month", note: "Management fee only. Ad spend is paid to the platforms." },
+  { service: "Social media marketing", range: "$500 to $2,500 / month", note: "Depends on platforms and posting frequency." },
+  { service: "Content marketing", range: "$500 to $3,000 / month", note: "Depends on volume, depth and subject expertise." },
+  { service: "Email marketing and automation", range: "$300 to $1,500 / month", note: "Often plus a one-time setup." },
+  { service: "Website design", range: "$300 to $10,000+", note: "One-time, from template-based to fully custom." },
 ];
 
 const faqs = [
@@ -218,6 +227,29 @@ export default function PricingPage() {
               </Link>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="bg-surface py-20 px-6 border-t border-line">
+        <div className="max-w-190 mx-auto">
+          <h2 className="display-lg text-title mb-3 text-center">What digital marketing typically costs.</h2>
+          <p className="text-[15px] leading-7 text-prose text-center max-w-xl mx-auto mb-10">
+            Typical monthly market ranges for small and mid-size businesses, so you can sanity-check any quote, ours included. These are not our prices. Ours are above, and retainers are fixed after a free audit.
+          </p>
+          <div className="bg-card rounded-xl shadow-card overflow-hidden">
+            {marketRanges.map(({ service, range, note }) => (
+              <div key={service} className="grid sm:grid-cols-[1fr_auto] gap-1 sm:gap-6 px-6 py-4 border-b border-line last:border-b-0">
+                <div>
+                  <p className="text-[15px] font-semibold text-title">{service}</p>
+                  <p className="text-[13px] text-prose">{note}</p>
+                </div>
+                <p className="text-[15px] font-semibold text-title sm:text-right tabular-nums">{range}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-[13px] text-faint text-center mt-4">
+            Read more: <Link href="/blog/digital-marketing-cost-guide" className="text-link underline">digital marketing cost guide</Link> and <Link href="/blog/digital-marketing-packages-and-monthly-pricing" className="text-link underline">packages and monthly pricing</Link>.
+          </p>
         </div>
       </section>
 

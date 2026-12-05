@@ -64,6 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@pinexadigital",
     title: `${SITE.brandName} | Digital Marketing Agency: SEO, PPC, Social Media`,
     description: SITE.description,
     images: ["/og"],
@@ -122,8 +123,7 @@ const jsonLd = {
         height: 512,
       },
       sameAs: [
-        "https://www.linkedin.com/in/pinexa-digital-064059420",
-        "https://www.instagram.com/pinexadigital/",
+        ...SITE.socials.map((s) => s.href),
       ],
       contactPoint: {
         "@type": "ContactPoint",

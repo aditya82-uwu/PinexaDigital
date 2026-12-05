@@ -14,6 +14,14 @@ export const SITE = {
   /** Short label used in titles, alt text and structured data. */
   positioning: "Digital Marketing Agency",
   /** Markets we actively serve; used in structured data and copy. Not exclusive. */
+  /** Official profiles. Used in the footer and Organization sameAs. */
+  socials: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/pinexa-digital-064059420/" },
+    { label: "Instagram", href: "https://www.instagram.com/pinexadigital/" },
+    { label: "X", href: "https://x.com/pinexadigital" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61597461231009" },
+    { label: "Reddit", href: "https://www.reddit.com/user/PinexDigital/" },
+  ],
   markets: ["United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates", "India", "Europe"],
 } as const;
 

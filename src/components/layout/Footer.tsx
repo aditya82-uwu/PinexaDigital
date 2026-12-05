@@ -38,6 +38,10 @@ const cols = [
     ],
   },
   {
+    label: "FOLLOW US",
+    links: SITE.socials.map((s) => ({ label: s.label, href: s.href })),
+  },
+  {
     label: "CONTACT",
     links: [
       { label: SITE.emailContact, href: `mailto:${SITE.emailContact}` },
@@ -52,7 +56,7 @@ export default function Footer() {
     <footer className="relative bg-contrast overflow-hidden">
       <DottedWaveBackground />
       <div className="relative max-w-[1400px] mx-auto px-6 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-10">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-10">
           {cols.map((col) => (
             <div key={col.label}>
               <p className="eyebrow mb-4 text-on-contrast-faint">{col.label}</p>

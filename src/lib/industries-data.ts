@@ -194,10 +194,10 @@ export const industries: Industry[] = [
     name: "Landscaping and lawn care",
     customerNoun: "landscaper",
     blurb: "Seasonal demand, recurring contracts and before-and-after proof.",
-    metaTitle: "Digital Marketing and Websites for Landscapers",
+    metaTitle: "Digital Marketing for Landscaping and Lawn Care Companies",
     metaDescription:
-      "Landscaping and lawn care website design, local SEO and Google Ads. Win seasonal leads and recurring contracts. Fixed-price website handed over to you.",
-    h1: "Digital marketing and websites for landscaping and lawn care companies.",
+      "Digital marketing for landscaping and lawn care companies: local SEO, social media and a fast website that fills your spring calendar. Fixed price, handed over.",
+    h1: "Digital marketing for landscaping and lawn care companies.",
     intro:
       "Landscaping is visual and seasonal. We build a site that shows your best work, and the local search and ads that fill your calendar before the season starts.",
     searches: [
@@ -227,18 +227,20 @@ export const industries: Industry[] = [
       { q: "How much does a landscaping website cost?", a: "Starter is $299 and Growth is $499. A photo-heavy site fits comfortably in either." },
       { q: "Can customers request quotes with photos?", a: "Yes. A simple form can let visitors upload photos, which cuts the number of site visits you need." },
       { q: "Do I need to manage a database?", a: "No. The site is a simple build you own and can leave alone, with optional care plans." },
+      { q: "Do you offer digital marketing for lawn care and turf care companies?", a: "Yes. We build the website, rank it for lawn care and landscaping searches in your service area, and run social media that shows your finished work." },
+      { q: "Is social media worth it for landscapers?", a: "Usually yes. Before and after photos and short project videos do well on Instagram and Facebook, and they give quote requests a visual reason to pick you." },
     ],
-    relatedPosts: ["seo-for-small-business-us", "email-vs-sms-marketing-small-business", "contact-form-conversion-tips"],
+    relatedPosts: ["digital-marketing-for-landscaping-and-lawn-care", "seo-for-small-business-us", "digital-marketing-cost-guide"],
   },
   {
     slug: "cleaning-services",
     name: "Cleaning services",
     customerNoun: "cleaning company",
     blurb: "Residential and commercial cleaners who win on trust and easy booking.",
-    metaTitle: "Digital Marketing and Websites for Cleaning Companies",
+    metaTitle: "Digital Marketing for Cleaning Companies and Services",
     metaDescription:
-      "Cleaning company website design, local SEO and Google Ads for house and office cleaners. Easy quotes, recurring bookings. Fixed-price site handed over to you.",
-    h1: "Digital marketing and websites for cleaning companies.",
+      "Digital marketing for cleaning companies: local SEO, PPC and a quote-ready website for house, office and carpet cleaners. Fixed price, handed over to you.",
+    h1: "Digital marketing for cleaning companies and cleaning services.",
     intro:
       "Cleaning is a trust business with lots of competition. We build websites that make pricing and booking simple, and local marketing that brings in recurring customers.",
     searches: [
@@ -268,8 +270,10 @@ export const industries: Industry[] = [
       { q: "How much does a cleaning company website cost?", a: "Websites start at $299 for up to 5 pages and $499 for up to 12 pages." },
       { q: "Can the site take bookings?", a: "Yes. We can add a booking or quote form that emails you, or connect a simple scheduling tool. It stays a simple, hand-over site." },
       { q: "Do you handle commercial cleaning marketing too?", a: "Yes. Commercial buyers search differently, so we build separate pages and, if useful, LinkedIn or outreach campaigns." },
+      { q: "Do you run PPC for cleaning companies?", a: "Yes. We manage Google Ads for house cleaning, deep cleaning, office cleaning and carpet cleaning searches, for a fixed monthly fee with ad spend paid directly to Google." },
+      { q: "Can you help a carpet cleaning or specialty cleaning business?", a: "Yes. Specialty services get their own pages and ads, because buyers search for them by name and compare far fewer companies." },
     ],
-    relatedPosts: ["seo-for-small-business-us", "crm-automation-small-business-guide", "contact-form-conversion-tips"],
+    relatedPosts: ["digital-marketing-for-cleaning-companies", "crm-automation-small-business-guide", "digital-marketing-cost-guide"],
   },
   {
     slug: "car-wash-and-detailing",
@@ -317,12 +321,12 @@ export const industries: Industry[] = [
     name: "Contractors and remodelers",
     customerNoun: "contractor",
     blurb: "Higher-ticket projects where portfolio and credibility win the bid.",
-    metaTitle: "Digital Marketing and Websites for Contractors",
+    metaTitle: "Digital Marketing for Remodeling Contractors and Remodelers",
     metaDescription:
-      "General contractor and remodeling website design, local SEO and Google Ads. Showcase projects and win higher-value bids. Fixed-price website handed over to you.",
-    h1: "Digital marketing and websites for contractors and remodelers.",
+      "Digital marketing for remodeling contractors and home renovation companies: local SEO, PPC and a portfolio website that wins kitchen and bathroom jobs. Fixed price.",
+    h1: "Digital marketing for remodeling contractors and remodelers.",
     intro:
-      "Remodeling jobs are big decisions. We build websites that showcase finished projects and answer the questions homeowners have, and the local search presence that brings in quote requests.",
+      "Remodeling jobs are big decisions. We build websites that showcase finished projects and answer the questions homeowners have, and the local search presence that brings in quote requests. Whether you run a home renovation company, a bathroom remodeling business or a general contracting firm, we handle SEO, PPC and the website as one system.",
     searches: [
       "kitchen remodel contractor",
       "bathroom renovation in [city]",
@@ -350,8 +354,10 @@ export const industries: Industry[] = [
       { q: "How much does a contractor website cost?", a: "Websites start at $299 and $499, with larger portfolios quoted on request." },
       { q: "Will I need a developer to add new projects?", a: "We can set the site up so adding a project is simple, and offer care plans if you prefer to hand updates to us." },
       { q: "Do you build sites for general contractors and trades?", a: "Yes. The structure works for general contractors, remodelers, builders and specialist trades." },
+      { q: "Do you offer PPC and Google Ads for remodelers?", a: "Yes. We run Google Ads for kitchen, bathroom and whole-home remodeling searches, with landing pages for each project type so clicks turn into consultation requests." },
+      { q: "What does a digital marketing agency for remodeling contractors actually do?", a: "We build your portfolio website, rank it for project and area searches, manage paid search, and set up reviews and follow-up so more consultation requests become signed jobs." },
     ],
-    relatedPosts: ["web-design-for-roofing-companies", "seo-for-small-business-us", "does-my-business-need-a-blog"],
+    relatedPosts: ["digital-marketing-for-remodeling-contractors", "web-design-for-roofing-companies", "digital-marketing-cost-guide"],
   },
 ];
 

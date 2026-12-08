@@ -90,7 +90,8 @@ export default function IndustryPageTemplate({ industry }: { industry: Industry 
         <div className="max-w-350 mx-auto">
           <h2 className="display-lg text-title mb-3">The marketing that fits this trade.</h2>
           <p className="text-[16px] leading-7 text-prose max-w-xl mb-10">
-            You do not need every channel. For {name.toLowerCase()}, these do the most work.
+            You do not need every channel. For {name.toLowerCase()}, these do the most work. Curious about budgets? Read our{" "}
+            <Link href="/blog/digital-marketing-cost-guide" className="text-link underline">digital marketing cost guide</Link>.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             {channelMix.map(({ service, href, why }) => (

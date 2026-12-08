@@ -183,7 +183,7 @@ export const marketingPosts: Post[] = [
       "What digital marketing really costs: typical pricing models for SEO, PPC, social media, content, and email, what drives price, and how to avoid overpaying.",
     seoTitle: "Digital Marketing Cost 2026: Price List and Packages",
     seoDescription:
-      "How much does digital marketing cost per month? Typical price list for SEO, PPC, social, content and email, monthly packages, agency fees and how to budget.",
+      "How much does digital marketing cost? Monthly price list for SEO, PPC, social, content and email, plus agency rates, subscriptions and how to budget.",
     date: "2026-10-11",
     readTime: "8 min read",
     category: "Pricing",
@@ -193,6 +193,26 @@ export const marketingPosts: Post[] = [
       {
         t: "p",
         v: "Digital marketing costs vary widely because the work varies widely. A local business that needs a handful of calls a week has very different needs from an international e-commerce brand fighting for competitive keywords. Most agencies charge in one of four ways: a monthly retainer, a fixed project fee, an hourly rate, or a percentage of ad spend. Understanding each model helps you compare quotes honestly.",
+      },
+      {
+        t: "h2",
+        v: "How much does digital marketing cost? The short answer",
+      },
+      {
+        t: "p",
+        v: "Most small and mid-size businesses spend between $1,000 and $5,000 a month on digital marketing services, plus ad spend. A single channel such as SEO or PPC management usually costs $500 to $3,000 a month, and a multi-channel retainer costs more. One-time projects such as a website or CRM setup are priced separately. The sections below break this down by channel, model and business size.",
+      },
+      {
+        t: "ul",
+        v: [
+          "Local business starting out: about $500 to $1,500 a month, usually one channel plus a good website.",
+          "Growing small business: about $1,500 to $4,000 a month across two or three channels.",
+          "Established or multi-market brand: $4,000 a month and up, with several channels and regular reporting.",
+        ],
+      },
+      {
+        t: "p",
+        v: "Want a number for your own situation? Build a plan with the [plan builder on our pricing page](/pricing), or [request a free audit](/contact) and we will send a fixed quote.",
       },
       {
         t: "h2",
@@ -271,6 +291,22 @@ export const marketingPosts: Post[] = [
       {
         t: "p",
         v: "Most agencies charge between $1,000 and $5,000 a month for a multi-channel retainer, though small local campaigns can cost less and enterprise programs far more. Agency fees are separate from ad spend. Always ask for a written scope and what is included before you compare prices.",
+      },
+      {
+        t: "h2",
+        v: "Is digital marketing a subscription? Contracts and monthly plans",
+      },
+      {
+        t: "p",
+        v: "Most ongoing digital marketing is sold as a monthly subscription, because channels like SEO, social media and ad management are continuous work rather than a one-time job. Before you sign, ask whether the plan is month to month or has a minimum term, what notice you need to cancel, and who owns the accounts and content if you leave. A plan you can leave with your data and ad accounts intact is a far safer purchase than a long contract.",
+      },
+      {
+        t: "h2",
+        v: "Agency rates versus freelancers and in-house hires",
+      },
+      {
+        t: "p",
+        v: "Freelancers often charge less per hour than agencies, but you manage the work, and one person rarely covers SEO, ads, content, design and analytics well. An in-house marketer gives you focus, but the salary is a fixed cost before you pay for tools or ad spend. Agencies cost more per hour than freelancers and less than a full team, and they bring specialists in every channel. Many businesses combine them: one in-house lead and an agency for execution.",
       },
       {
         t: "h2",

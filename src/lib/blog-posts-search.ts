@@ -643,4 +643,263 @@ export const searchPosts: Post[] = [
       },
     ],
   },
+  {
+    slug: "digital-marketing-for-remodeling-contractors",
+    title: "Digital marketing for remodeling contractors: what works and what it costs.",
+    excerpt:
+      "How remodelers and home renovation companies win more kitchen, bathroom and whole-home jobs with local SEO, PPC, a strong portfolio site and reviews.",
+    seoTitle: "Digital Marketing for Remodeling Contractors (2026)",
+    seoDescription:
+      "Digital marketing for remodelers: local SEO, PPC, a portfolio website and reviews that win kitchen and bathroom jobs, with typical costs and a 90-day plan.",
+    date: "2026-12-08",
+    readTime: "7 min read",
+    category: "Industries",
+    accent: "bg-orange-500/10 text-orange-600 dark:text-orange-400",
+    image: "/images/blog/web-design-for-roofing-companies.webp",
+    content: [
+      {
+        t: "p",
+        v: "Digital marketing for remodeling contractors means getting found by homeowners who are planning a kitchen, bathroom, addition or whole-home renovation, and giving them enough proof to ask you for a quote. Remodeling is a high-ticket, slow decision. Buyers research for weeks, compare several companies and care about credibility more than speed. That changes which channels matter.",
+      },
+      {
+        t: "h2",
+        v: "Why remodeling marketing is different",
+      },
+      {
+        t: "ul",
+        v: [
+          "Jobs are large, so one extra signed project pays for months of marketing.",
+          "Buyers research first, so guides, cost pages and photos work harder than a slogan.",
+          "Most searches are local and tied to a project type, such as bathroom remodeling in your city.",
+          "Trust decides the shortlist: reviews, licenses, insurance and finished work.",
+        ],
+      },
+      {
+        t: "h2",
+        v: "The channels that work for remodelers",
+      },
+      {
+        t: "ul",
+        v: [
+          "Local SEO: pages for each project type and service area, plus a complete Google Business Profile. See our [SEO service](/services/seo).",
+          "PPC and Google Ads: search ads for bathroom remodeling, kitchen remodeling and general contractor searches, sent to project-specific landing pages. See [PPC management](/services/paid-advertising).",
+          "A portfolio website: detailed project pages with photos, scope, timeline and cost ranges, built to turn visitors into consultation requests.",
+          "Reviews: a steady flow of recent Google reviews often decides between two similar companies.",
+          "Social media: Instagram, Facebook and Houzz-style visual platforms for finished work and behind-the-scenes progress.",
+        ],
+      },
+      {
+        t: "h2",
+        v: "What a remodeling website needs",
+      },
+      {
+        t: "p",
+        v: "A page for every project type, a gallery of real completed work, a clear explanation of your process, honest cost guidance, visible licensing and insurance, and a short consultation form. Pages like these are how a remodeler ranks for searches such as home renovation contractors or bathroom remodeling near me. We cover the full checklist on our [contractors and remodelers page](/industries/remodeling-contractors).",
+      },
+      {
+        t: "h2",
+        v: "What does it cost?",
+      },
+      {
+        t: "note",
+        v: "These are typical market ranges, not our quotes. Prices depend on your area, competition and goals.",
+      },
+      {
+        t: "ul",
+        v: [
+          "Local SEO for a remodeler: roughly $500 to $2,000 a month.",
+          "PPC management: roughly $500 to $1,500 a month in fees, plus ad spend paid to Google.",
+          "A portfolio website: from a few hundred dollars for a simple build to several thousand for a custom one. Our own [website pricing](/pricing) starts at $299.",
+        ],
+      },
+      {
+        t: "p",
+        v: "For a broader view of agency pricing, read our [digital marketing cost guide](/blog/digital-marketing-cost-guide).",
+      },
+      {
+        t: "h2",
+        v: "A simple 90-day plan",
+      },
+      {
+        t: "ol",
+        v: [
+          "Days 1 to 30: fix your Google Business Profile, publish or rebuild project pages and set up call and form tracking.",
+          "Days 31 to 60: launch search ads for your two most profitable project types and start collecting reviews after every job.",
+          "Days 61 to 90: review which pages and ads produce consultations, cut the weak ones and add service-area pages.",
+        ],
+      },
+      {
+        t: "p",
+        v: "If you run a remodeling company and want a plan built around your area and project mix, [request a free audit](/contact?industry=remodeling-contractors).",
+      },
+    ],
+  },
+  {
+    slug: "digital-marketing-for-landscaping-and-lawn-care",
+    title: "Digital marketing for landscaping and lawn care companies: a seasonal playbook.",
+    excerpt:
+      "How landscaping, lawn care and turf care companies fill the season with local SEO, social media and a photo-led website, and how to turn one-off jobs into recurring clients.",
+    seoTitle: "Digital Marketing for Landscaping and Lawn Care Companies",
+    seoDescription:
+      "Digital marketing for landscaping and lawn care companies: local SEO, social media, a photo-led website and seasonal campaigns that win recurring clients.",
+    date: "2026-12-08",
+    readTime: "7 min read",
+    category: "Industries",
+    accent: "bg-green-500/10 text-green-600 dark:text-green-400",
+    image: "/images/blog/seo-pricing-guide-small-business.webp",
+    content: [
+      {
+        t: "p",
+        v: "Landscaping and lawn care marketing is seasonal and visual. Searches climb as the weather warms, homeowners compare a handful of companies, and photos of finished work often decide who gets the quote. The goal is to be visible before the rush, then turn first-time jobs into recurring service.",
+      },
+      {
+        t: "h2",
+        v: "Start before the season",
+      },
+      {
+        t: "p",
+        v: "The companies that win spring are the ones that were ready in winter. Update your website, refresh your Google Business Profile, publish service and area pages and schedule your social content early. SEO takes months, so starting in the quiet season means rankings are in place when demand arrives.",
+      },
+      {
+        t: "h2",
+        v: "What works for landscapers and lawn care providers",
+      },
+      {
+        t: "ul",
+        v: [
+          "Local SEO: separate pages for lawn care, landscape design, hardscaping, cleanups and any seasonal services, each aimed at the towns you serve. See our [SEO service](/services/seo).",
+          "Google Business Profile: complete categories, service areas, photos and a steady flow of reviews.",
+          "Social media for landscapers: Instagram and Facebook suit before and after photos and short project videos. See [social media marketing](/services/social-media-marketing).",
+          "Paid search: useful when you want leads fast, for example when opening a new route or launching a new service.",
+          "Email and reminders: seasonal check-ins bring past clients back without paying for new leads.",
+        ],
+      },
+      {
+        t: "h2",
+        v: "Website essentials",
+      },
+      {
+        t: "p",
+        v: "A fast, photo-led gallery, a quote form that lets visitors upload pictures of their yard, clear service and plan pages, and pages for each area you cover. If you are comparing options for website development for a lawn care or turf care company, look for a simple build you own, with no database to maintain. Our [landscaping industry page](/industries/landscaping) lists the full checklist.",
+      },
+      {
+        t: "h2",
+        v: "Turn one-off jobs into recurring revenue",
+      },
+      {
+        t: "ul",
+        v: [
+          "Offer a weekly, biweekly or monthly plan on the website, with a simple price range.",
+          "Follow every job with a review request and a rebooking offer.",
+          "Send a spring and fall reminder to past customers.",
+        ],
+      },
+      {
+        t: "h2",
+        v: "What it costs",
+      },
+      {
+        t: "note",
+        v: "Typical market ranges, not our quotes. Your area and competition change the numbers.",
+      },
+      {
+        t: "ul",
+        v: [
+          "Local SEO: roughly $500 to $1,500 a month for most local service businesses.",
+          "Social media management: roughly $500 to $1,500 a month.",
+          "Website: our [Starter and Growth packages](/pricing) cost $299 and $499.",
+        ],
+      },
+      {
+        t: "p",
+        v: "See how these compare in our [digital marketing cost guide](/blog/digital-marketing-cost-guide). When you are ready, [ask for a free audit](/contact?industry=landscaping).",
+      },
+    ],
+  },
+  {
+    slug: "digital-marketing-for-cleaning-companies",
+    title: "Digital marketing for cleaning companies: SEO, PPC and recurring clients.",
+    excerpt:
+      "How house, office and carpet cleaning businesses get found locally, run profitable Google Ads and turn first jobs into recurring bookings.",
+    seoTitle: "Digital Marketing for Cleaning Companies: SEO and PPC",
+    seoDescription:
+      "Digital marketing for cleaning companies: local SEO, PPC and a quote-ready website for house, office and carpet cleaners that turn first jobs into recurring clients.",
+    date: "2026-12-08",
+    readTime: "7 min read",
+    category: "Industries",
+    accent: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
+    image: "/images/blog/contact-form-conversion-tips.webp",
+    content: [
+      {
+        t: "p",
+        v: "Cleaning is a trust business with a lot of competition. Whether you run a house cleaning service, a commercial cleaning company or a carpet cleaning firm, customers choose on reviews, price clarity and how easy it is to book. Digital marketing for a cleaning business should make you easy to find, easy to trust and easy to rebook.",
+      },
+      {
+        t: "h2",
+        v: "Where cleaning customers come from",
+      },
+      {
+        t: "ul",
+        v: [
+          "Google Maps and local search: most cleaning searches include a location or the words near me.",
+          "Google Ads: people searching for house cleaning, deep cleaning or office cleaning are ready to book.",
+          "Referrals and reviews: a strong Google review profile supports every other channel.",
+          "Past customers: reminders and rebooking offers convert at a much lower cost than new leads.",
+        ],
+      },
+      {
+        t: "h2",
+        v: "Local SEO for cleaning companies",
+      },
+      {
+        t: "p",
+        v: "Build a page for each service, such as regular cleaning, deep cleaning, move-out cleaning, office cleaning and carpet cleaning, and a page for each area you cover. Add a complete Google Business Profile with accurate service areas and fresh reviews. See our [SEO service](/services/seo) for how we approach this.",
+      },
+      {
+        t: "h2",
+        v: "PPC for cleaning companies",
+      },
+      {
+        t: "p",
+        v: "Google Ads can fill a schedule quickly, which is useful when you are starting out or adding crews. Keep campaigns tight: target the services you want most, send each ad to a matching page and track calls and form submissions, not just clicks. Cleaning clicks can be cheap or expensive depending on your city, so model the cost per booking before you scale. See [PPC management](/services/paid-advertising) for how we run accounts.",
+      },
+      {
+        t: "h2",
+        v: "A website that books jobs",
+      },
+      {
+        t: "ul",
+        v: [
+          "A short quote or booking form that works well on a phone.",
+          "Clear pricing guidance, because it filters enquiries and builds trust.",
+          "Insurance, staff vetting and a satisfaction guarantee shown on every page.",
+          "Reviews placed next to the call to action.",
+        ],
+      },
+      {
+        t: "p",
+        v: "More detail is on our [cleaning services industry page](/industries/cleaning-services).",
+      },
+      {
+        t: "h2",
+        v: "Recurring clients are the real prize",
+      },
+      {
+        t: "p",
+        v: "A one-time clean pays once. A weekly or monthly client pays for years. Offer a recurring plan, follow up after the first visit and send simple reminders. Our [email and automation service](/services/crm-automation) can set this up using the tools you already have.",
+      },
+      {
+        t: "h2",
+        v: "What it costs",
+      },
+      {
+        t: "note",
+        v: "These are typical market ranges, not our quotes. Costs vary by city and competition.",
+      },
+      {
+        t: "p",
+        v: "Local SEO often runs $500 to $1,500 a month, and PPC management $500 to $1,500 a month in fees plus ad spend. Our websites start at $299. For the bigger picture, read the [digital marketing cost guide](/blog/digital-marketing-cost-guide), then [request a free audit](/contact?industry=cleaning-services).",
+      },
+    ],
+  },
 ];

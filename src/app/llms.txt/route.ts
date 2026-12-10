@@ -23,6 +23,8 @@ export function GET() {
 - [Web Design & Development](${siteUrl("/services/web-design")}): Conversion-focused websites and landing pages from $299
 - [E-commerce Marketing](${siteUrl("/services/ecommerce")}): Shopify and WooCommerce growth, product SEO, shopping ads, and email flows
 - [Website Maintenance](${siteUrl("/services/maintenance")}): Monthly plans from $97 a month
+- [Industries](${siteUrl("/industries")}): Marketing for roofing, HVAC, plumbing, electricians, landscaping, cleaning services, car wash and detailing, and remodeling contractors
+- [Portfolio](${siteUrl("/portfolio")}): Web design portfolio and live website demos
 - [Blog](${siteUrl("/blog")}): Guides on SEO, PPC, social media, content marketing, email, web design, and e-commerce growth
 - [About](${siteUrl("/about")}): Agency story and approach
 - [Contact](${siteUrl("/contact")}): Get a free marketing audit. Response within 24 hours

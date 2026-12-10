@@ -219,7 +219,7 @@ export default function HomeClient() {
             >
               <Image
                 src="/images/home/about-sprint.webp"
-                alt="Design process"
+                alt="Designer sketching a website layout"
                 width={300}
                 height={220}
                 className="w-full h-full object-cover"

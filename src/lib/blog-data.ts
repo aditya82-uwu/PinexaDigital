@@ -27,6 +27,7 @@ export interface Post {
 
 import { marketingPosts } from "./blog-posts-marketing";
 import { searchPosts } from "./blog-posts-search";
+import { team202612Posts } from "./blog-posts-202612-team";
 
 const basePosts: Post[] = [
   {
@@ -3872,7 +3873,7 @@ const basePosts: Post[] = [
   },
 ];
 
-export const posts: Post[] = [...searchPosts, ...marketingPosts, ...basePosts];
+export const posts: Post[] = [...team202612Posts, ...searchPosts, ...marketingPosts, ...basePosts];
 
 export function getPost(slug: string): Post | undefined {
   return posts.find((p) => p.slug === slug);
